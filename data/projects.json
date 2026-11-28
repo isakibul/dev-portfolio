@@ -1,0 +1,91 @@
+[
+  {
+    "title": "HirenNova",
+    "subtitle": "AI-powered job platform for jobseekers, recruiters, and hiring teams",
+    "description": "Developed an AI-powered recruitment platform with intelligent job matching, resume analysis, candidate discovery, application tracking, collaborative hiring workflows, role-based dashboards, and AI-driven recruitment insights.",
+    "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=900&q=80",
+    "tags": [
+      "AI Integration",
+      "Job Matching",
+      "Resume Analysis",
+      "Dashboards"
+    ],
+    "actions": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/isakibul/hirenova"
+      },
+      {
+        "label": "Demo Video",
+        "href": "https://drive.google.com/file/d/1qwM0Lz8Ye3NYiy6E7D7iiVZc-pfKj7qa/view?usp=sharing"
+      },
+      {
+        "label": "Architecture",
+        "href": "https://drive.google.com/drive/folders/1aqahdStH36a7gP9BclHR0-5gCLp2S41e?usp=sharing"
+      }
+    ]
+  },
+  {
+    "title": "E-Commerce Microservice",
+    "subtitle": "Dockerized microservice backend system with Kong API Gateway, Keycloak, PostgreSQL, Redis, and RabbitMQ",
+    "description": "Developed a production-aware e-commerce microservice platform with seven Node.js backend services for authentication, users, products, inventory, cart, orders, and email. The system uses Kong as the public API gateway, Keycloak for JWT/OIDC authentication, PostgreSQL for data, Redis for cart workflows, and RabbitMQ for asynchronous messaging.",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&q=80",
+    "tags": [
+      "Node.js",
+      "Kong",
+      "Keycloak",
+      "PostgreSQL",
+      "Redis",
+      "RabbitMQ",
+      "Docker"
+    ],
+    "actions": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/isakibul/e-commerce-microservice"
+      },
+      {
+        "label": "Demo Video",
+        "href": "https://drive.google.com/file/d/1T95iineGlWydK3CduVEZofXhPHUfkjMO/view?usp=sharing"
+      },
+      {
+        "label": "Architecture",
+        "href": "https://drive.google.com/drive/folders/1Rs0YtJOApOBfZejPKbC-RByMHgTIC2jN?usp=sharing"
+      }
+    ]
+  },
+  {
+    "title": "EventWave",
+    "subtitle": "Event management platform built with Next.js and MongoDB",
+    "description": "Developed a full-stack event management platform using Next.js for client and server-side features with MongoDB for persistent event data. The platform supports event discovery, management workflows, and streamlined event organization.",
+    "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900&q=80",
+    "tags": ["Next.js", "MongoDB", "Full Stack", "Event Management"],
+    "actions": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/isakibul/eventwave"
+      },
+      {
+        "label": "Demo",
+        "href": "https://eventwave-alpha.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "NextVerse",
+    "subtitle": "Social media and content sharing platform built with React.js and Firebase",
+    "description": "Developed a social media and content sharing platform using React.js, Firebase, and related frontend tools to support a modern content-driven user experience.",
+    "image": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=900&q=80",
+    "tags": ["React.js", "Firebase", "Social Media", "Content Sharing"],
+    "actions": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/isakibul/nextverse"
+      },
+      {
+        "label": "Demo",
+        "href": ""
+      }
+    ]
+  }
+]
