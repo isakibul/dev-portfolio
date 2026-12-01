@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sakibul Islam // Web3 & Full-Stack Builder",
+  title: "Sakibul Islam - Web3 & Full-Stack Builder",
   description:
     "Backend-Focused Full-Stack Developer specializing in backend architecture, API design, and applied AI integration.",
 };
