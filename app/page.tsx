@@ -1,20 +1,15 @@
 import skills from "@/data/skills.json";
 import projects from "@/data/projects.json";
-import {
-  Web3Navbar,
-  CopyEmailButton,
-  CursorGlow,
-} from "@/app/components/Web3Shell";
-import {
-  HoloIdentityCard,
-  ProtocolTicker,
-  ProjectsExplorer,
-  NodeConsole,
-} from "@/app/components/Web3RichSections";
+import { Navbar } from "@/app/components/Navbar";
+import { CopyEmailButton } from "@/app/components/CopyEmailButton";
+import { CursorGlow } from "@/app/components/CursorGlow";
+import { HoloIdentityCard } from "@/app/components/HoloIdentityCard";
+import { ProtocolTicker } from "@/app/components/ProtocolTicker";
+import { ProjectsExplorer } from "@/app/components/ProjectsExplorer";
+import { NodeConsole } from "@/app/components/NodeConsole";
 
 const PROTOCOL_PILLARS = [
   {
-    layer: "LAYER_01",
     title: "Backend & Microservices",
     icon: "fa-solid fa-network-wired",
     accent: "cyan",
@@ -22,7 +17,6 @@ const PROTOCOL_PILLARS = [
     tags: ["Node.js", "Microservices", "Docker", "RabbitMQ"],
   },
   {
-    layer: "LAYER_02",
     title: "Data, Auth & Caching",
     icon: "fa-solid fa-database",
     accent: "violet",
@@ -30,7 +24,6 @@ const PROTOCOL_PILLARS = [
     tags: ["PostgreSQL", "MongoDB", "Redis", "Keycloak"],
   },
   {
-    layer: "LAYER_03",
     title: "Full-Stack & Applied AI",
     icon: "fa-solid fa-wand-magic-sparkles",
     accent: "emerald",
@@ -41,25 +34,19 @@ const PROTOCOL_PILLARS = [
 
 export default function Home() {
   return (
-    <div className="web3-root" id="top">
-      {/* Ambient Web3 Background Layers */}
-      <div className="web3-bg-grid" aria-hidden="true" />
-      <div className="web3-orb web3-orb-cyan" aria-hidden="true" />
-      <div className="web3-orb web3-orb-violet" aria-hidden="true" />
+    <div className="site-root" id="top">
+      {/* Ambient Background Layers */}
+      <div className="bg-grid" aria-hidden="true" />
+      <div className="bg-orb bg-orb-cyan" aria-hidden="true" />
+      <div className="bg-orb bg-orb-violet" aria-hidden="true" />
       <CursorGlow />
 
-      <Web3Navbar />
+      <Navbar />
 
       <div className="site-wrapper">
         {/* Hero */}
         <header className="hero">
           <div className="hero-content">
-            <div className="hero-eyebrow">
-              <span className="status-dot" />
-              <span>NODE // SAKIBUL ISLAM</span>
-              <span className="eyebrow-hash">0x5A4B...1B08</span>
-            </div>
-
             <h1>
               <span className="hero-title-prefix">Backend-Focused</span>
               <br />
@@ -94,31 +81,17 @@ export default function Home() {
                 href="https://wa.me/8801780775100"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-outline"
+                className="btn btn-whatsapp"
               >
-                <i
-                  className="fa-brands fa-whatsapp btn-icon-chat"
-                  aria-hidden="true"
-                />
-                <span>Contact via WhatsApp</span>
+                <span className="btn-whatsapp-icon" aria-hidden="true">
+                  <i className="fa-brands fa-whatsapp" />
+                </span>
+                <span className="btn-whatsapp-label">Contact via WhatsApp</span>
+                <span className="btn-whatsapp-meta" aria-hidden="true">
+                  LIVE
+                  <i className="fa-solid fa-arrow-up-right-from-square" />
+                </span>
               </a>
-            </div>
-
-            <div className="hero-metrics" aria-label="Developer overview stats">
-              <div className="metric-item">
-                <span className="metric-value">0{projects.length}</span>
-                <span className="metric-label">Shipped Builds</span>
-              </div>
-              <div className="metric-divider" aria-hidden="true" />
-              <div className="metric-item">
-                <span className="metric-value">{skills.length}+</span>
-                <span className="metric-label">Core Modules</span>
-              </div>
-              <div className="metric-divider" aria-hidden="true" />
-              <div className="metric-item">
-                <span className="metric-value">API + AI</span>
-                <span className="metric-label">Architecture</span>
-              </div>
             </div>
           </div>
 
@@ -135,21 +108,20 @@ export default function Home() {
         {/* Core Protocol Architecture Pillars */}
         <section id="architecture">
           <div className="section-header">
-            <span className="section-index">01 // CORE PROTOCOL LAYERS</span>
+            <span className="section-index">01 CORE PROTOCOL LAYERS</span>
             <h2 className="section-title">Engineering Focus</h2>
           </div>
 
           <div className="pillars-grid">
             {PROTOCOL_PILLARS.map((pillar) => (
               <div
-                key={pillar.layer}
+                key={pillar.title}
                 className={`pillar-card accent-${pillar.accent}`}
               >
                 <div className="pillar-top">
                   <span className="pillar-icon">
                     <i className={pillar.icon} aria-hidden="true" />
                   </span>
-                  <span className="pillar-layer">{pillar.layer}</span>
                 </div>
                 <h3>{pillar.title}</h3>
                 <p>{pillar.desc}</p>
@@ -168,7 +140,7 @@ export default function Home() {
         {/* About: Stack & Contact */}
         <section id="about">
           <div className="section-header">
-            <span className="section-index">02 // PROTOCOL STACK &amp; COMMS</span>
+            <span className="section-index">02 PROTOCOL STACK &amp; COMMS</span>
             <h2 className="section-title">Capabilities &amp; Identity</h2>
           </div>
 
@@ -261,7 +233,7 @@ export default function Home() {
         {/* Projects */}
         <section id="projects">
           <div className="section-header">
-            <span className="section-index">03 // ON-CHAIN &amp; CLOUD BUILDS</span>
+            <span className="section-index">03 ON-CHAIN &amp; CLOUD BUILDS</span>
             <h2 className="section-title">Selected Projects</h2>
           </div>
 
@@ -271,7 +243,7 @@ export default function Home() {
         {/* Interactive Node Console */}
         <section id="console">
           <div className="section-header">
-            <span className="section-index">04 // INTERACTIVE TERMINAL</span>
+            <span className="section-index">04 INTERACTIVE TERMINAL</span>
             <h2 className="section-title">Query Node Console</h2>
           </div>
 
@@ -279,10 +251,10 @@ export default function Home() {
         </section>
 
         {/* Footer */}
-        <footer className="web3-footer">
+        <footer className="site-footer">
           <div className="footer-left">
             <span className="status-dot" />
-            <span>SAKIBUL ISLAM // BUILT FOR SCALE</span>
+            <span>SAKIBUL ISLAM</span>
           </div>
           <a href="#top" className="footer-top-link">
             <span>BACK TO TOP</span>

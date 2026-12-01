@@ -5,38 +5,15 @@ import { useState, useEffect } from "react";
 const EMAIL = "isakibul108@gmail.com";
 
 const NAV_ITEMS = [
-  { id: "top", idx: "00", label: "Overview" },
-  { id: "architecture", idx: "01", label: "Protocols" },
-  { id: "about", idx: "02", label: "Stack" },
-  { id: "projects", idx: "03", label: "Deployments" },
-  { id: "console", idx: "04", label: "Console" },
+  { id: "top", idx: "00", label: "Overview", shortLabel: "Home", icon: "fa-solid fa-house" },
+  { id: "architecture", idx: "01", label: "Protocols", shortLabel: "Focus", icon: "fa-solid fa-layer-group" },
+  { id: "about", idx: "02", label: "Stack", shortLabel: "Stack", icon: "fa-solid fa-microchip" },
+  { id: "projects", idx: "03", label: "Deployments", shortLabel: "Builds", icon: "fa-solid fa-rocket" },
+  { id: "console", idx: "04", label: "Console", shortLabel: "CLI", icon: "fa-solid fa-terminal" },
 ];
 
-export function CursorGlow() {
-  const [pos, setPos] = useState({ x: -500, y: -500 });
-
-  useEffect(() => {
-    const onMove = (e: MouseEvent) => {
-      setPos({ x: e.clientX, y: e.clientY });
-    };
-    window.addEventListener("mousemove", onMove, { passive: true });
-    return () => window.removeEventListener("mousemove", onMove);
-  }, []);
-
-  return (
-    <div
-      className="cursor-spotlight"
-      aria-hidden="true"
-      style={{
-        transform: `translate3d(${pos.x - 240}px, ${pos.y - 240}px, 0)`,
-      }}
-    />
-  );
-}
-
-export function Web3Navbar() {
+export function Navbar() {
   const [modalOpen, setModalOpen] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const [activeId, setActiveId] = useState("top");
 
@@ -50,26 +27,57 @@ export function Web3Navbar() {
   }, [modalOpen]);
 
   useEffect(() => {
-    const sections = NAV_ITEMS.map((item) => document.getElementById(item.id)).filter(
-      Boolean,
-    ) as HTMLElement[];
-
-    if (sections.length === 0) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target?.id) {
-          setActiveId(visible[0].target.id);
-        }
-      },
-      { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35, 0.6] },
+    const sectionIds = NAV_ITEMS.filter((item) => item.id !== "top").map(
+      (item) => item.id,
     );
 
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
+    let rafId = 0;
+
+    const updateActive = () => {
+      rafId = 0;
+
+      if (window.scrollY < 100) {
+        setActiveId("top");
+        return;
+      }
+
+      const nearBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 24;
+      if (nearBottom) {
+        setActiveId(sectionIds[sectionIds.length - 1] ?? "top");
+        return;
+      }
+
+      const triggerY = Math.min(window.innerHeight * 0.35, 240);
+      let current = "top";
+
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        if (el.getBoundingClientRect().top <= triggerY) {
+          current = id;
+        }
+      }
+
+      setActiveId(current);
+    };
+
+    const onScroll = () => {
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(updateActive);
+      }
+    };
+
+    updateActive();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, []);
 
   const handleCopyEmail = async () => {
@@ -84,14 +92,14 @@ export function Web3Navbar() {
 
   return (
     <>
-      <nav className="web3-nav" aria-label="Primary navigation">
-        <div className="web3-nav-inner">
+      <nav className="site-nav" aria-label="Primary navigation">
+        <div className="site-nav-inner">
           <a href="#top" className="nav-brand">
             <span className="nav-brand-hex" aria-hidden="true">
               <i className="fa-solid fa-cube" />
             </span>
             <span className="nav-brand-text">
-              sakibul<span className="nav-brand-accent">.dev</span>
+              isakibul
             </span>
           </a>
 
@@ -100,6 +108,7 @@ export function Web3Navbar() {
               <a
                 key={item.id}
                 href={`#${item.id}`}
+                onClick={() => setActiveId(item.id)}
                 className={`nav-link ${activeId === item.id ? "is-active" : ""}`}
               >
                 <span className="nav-link-idx">{item.idx}</span>
@@ -109,10 +118,6 @@ export function Web3Navbar() {
           </div>
 
           <div className="nav-right">
-            <span className="network-pill" title="Open to new opportunities">
-              <span className="status-dot" />
-              <span className="network-pill-text">MAINNET // OPEN</span>
-            </span>
             <button
               type="button"
               className="btn-connect"
@@ -121,36 +126,24 @@ export function Web3Navbar() {
               <i className="fa-solid fa-bolt" aria-hidden="true" />
               <span>Connect</span>
             </button>
-            <button
-              type="button"
-              className="nav-mobile-toggle"
-              aria-label="Toggle navigation menu"
-              aria-expanded={mobileMenuOpen}
-              onClick={() => setMobileMenuOpen((v) => !v)}
-            >
-              <i
-                className={mobileMenuOpen ? "fa-solid fa-xmark" : "fa-solid fa-bars"}
-                aria-hidden="true"
-              />
-            </button>
           </div>
         </div>
+      </nav>
 
-        {mobileMenuOpen && (
-          <div className="nav-mobile-drawer">
-            {NAV_ITEMS.map((item) => (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className={`nav-mobile-link ${activeId === item.id ? "is-active" : ""}`}
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                <span className="nav-link-idx">{item.idx}</span>
-                <span>{item.label}</span>
-              </a>
-            ))}
-          </div>
-        )}
+      {/* Mobile Bottom Tab Bar */}
+      <nav className="mobile-bottom-tabs" aria-label="Mobile navigation">
+        {NAV_ITEMS.map((item) => (
+          <a
+            key={item.id}
+            href={`#${item.id}`}
+            onClick={() => setActiveId(item.id)}
+            className={`mobile-tab-item ${activeId === item.id ? "is-active" : ""}`}
+            aria-current={activeId === item.id ? "page" : undefined}
+          >
+            <i className={item.icon} aria-hidden="true" />
+            <span>{item.shortLabel}</span>
+          </a>
+        ))}
       </nav>
 
       {modalOpen && (
@@ -163,12 +156,7 @@ export function Web3Navbar() {
         >
           <div className="connect-modal" onClick={(e) => e.stopPropagation()}>
             <div className="connect-modal-header">
-              <div>
-                <span className="connect-modal-eyebrow">
-                  DIRECT SIGNAL // 0xSAKI...1B08
-                </span>
-                <h2 id="connect-modal-title">Connect with Sakibul</h2>
-              </div>
+              <h2 id="connect-modal-title">Connect with Sakibul</h2>
               <button
                 type="button"
                 className="connect-close"
@@ -264,34 +252,5 @@ export function Web3Navbar() {
         </div>
       )}
     </>
-  );
-}
-
-export function CopyEmailButton({ email }: { email: string }) {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    } catch {
-      // Clipboard fallback ignored
-    }
-  };
-
-  return (
-    <button
-      type="button"
-      onClick={handleCopy}
-      className={`copy-chip ${copied ? "is-copied" : ""}`}
-      aria-label="Copy email address"
-    >
-      <i
-        className={copied ? "fa-solid fa-check" : "fa-regular fa-copy"}
-        aria-hidden="true"
-      />
-      <span>{copied ? "Copied" : "Copy"}</span>
-    </button>
   );
 }
