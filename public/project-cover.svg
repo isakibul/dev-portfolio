@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060a14" />
+      <stop offset="50%" stop-color="#0c1326" />
+      <stop offset="100%" stop-color="#070a16" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 180) rotate(30) scale(360 240)">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 430) rotate(-20) scale(380 260)">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="strokeAccent" x1="250" y1="140" x2="710" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.65" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bg)" />
+  <rect width="960" height="600" fill="url(#grid)" />
+  <rect width="960" height="600" fill="url(#glowCyan)" />
+  <rect width="960" height="600" fill="url(#glowViolet)" />
+
+  <!-- Subtle Geometric Orbit Rings -->
+  <circle cx="480" cy="300" r="195" stroke="#00f0ff" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="6 8" />
+  <circle cx="480" cy="300" r="135" stroke="#8b5cf6" stroke-opacity="0.14" stroke-width="1" />
+
+  <!-- Central Glass Frame -->
+  <rect x="260" y="152" width="440" height="296" rx="18" fill="#0b1224" fill-opacity="0.78" stroke="url(#strokeAccent)" stroke-width="1.5" />
+
+  <!-- Window Topbar -->
+  <line x1="260" y1="196" x2="700" y2="196" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <circle cx="288" cy="174" r="5" fill="#ef4444" fill-opacity="0.75" />
+  <circle cx="306" cy="174" r="5" fill="#f59e0b" fill-opacity="0.75" />
+  <circle cx="324" cy="174" r="5" fill="#10b981" fill-opacity="0.75" />
+  <rect x="614" y="166" width="62" height="16" rx="8" fill="#00f0ff" fill-opacity="0.12" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- Abstract Architecture Nodes Inside Frame -->
+  <rect x="292" y="226" width="136" height="72" rx="10" fill="#111c36" stroke="#00f0ff" stroke-opacity="0.28" stroke-width="1" />
+  <rect x="308" y="244" width="64" height="8" rx="4" fill="#00f0ff" fill-opacity="0.5" />
+  <rect x="308" y="262" width="98" height="6" rx="3" fill="#94a3b8" fill-opacity="0.25" />
+  <rect x="308" y="276" width="76" height="6" rx="3" fill="#94a3b8" fill-opacity="0.18" />
+
+  <rect x="532" y="226" width="136" height="72" rx="10" fill="#111c36" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1" />
+  <rect x="548" y="244" width="70" height="8" rx="4" fill="#a78bfa" fill-opacity="0.55" />
+  <rect x="548" y="262" width="94" height="6" rx="3" fill="#94a3b8" fill-opacity="0.25" />
+  <rect x="548" y="276" width="68" height="6" rx="3" fill="#94a3b8" fill-opacity="0.18" />
+
+  <!-- Connecting Pipeline -->
+  <line x1="428" y1="262" x2="532" y2="262" stroke="url(#strokeAccent)" stroke-width="2" stroke-dasharray="5 5" />
+  <circle cx="480" cy="262" r="14" fill="#081022" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1.5" />
+  <circle cx="480" cy="262" r="5" fill="#00f0ff" />
+
+  <!-- Bottom Code / Metric Bars -->
+  <rect x="292" y="324" width="376" height="92" rx="10" fill="#0d162c" stroke="#94a3b8" stroke-opacity="0.14" stroke-width="1" />
+  <rect x="312" y="346" width="110" height="7" rx="3.5" fill="#00f0ff" fill-opacity="0.4" />
+  <rect x="434" y="346" width="72" height="7" rx="3.5" fill="#8b5cf6" fill-opacity="0.45" />
+  <rect x="312" y="366" width="260" height="6" rx="3" fill="#94a3b8" fill-opacity="0.2" />
+  <rect x="312" y="384" width="190" height="6" rx="3" fill="#10b981" fill-opacity="0.35" />
+</svg>
