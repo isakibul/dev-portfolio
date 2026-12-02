@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export interface ProjectAction {
   label: string;
@@ -55,6 +55,24 @@ function matchesCategory(project: ProjectItem, cat: CategoryId): boolean {
 export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
   const [activeCat, setActiveCat] = useState<CategoryId>("all");
   const [inspected, setInspected] = useState<ProjectItem | null>(null);
+
+  useEffect(() => {
+    if (!inspected) return;
+    const prevBodyOverflow = document.body.style.overflow;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setInspected(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevBodyOverflow;
+      document.documentElement.style.overflow = prevHtmlOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [inspected]);
 
   const filtered = projects.filter((p) => matchesCategory(p, activeCat));
 
