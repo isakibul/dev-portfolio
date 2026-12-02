@@ -1496,7 +1496,8 @@ section:last-of-type {
   font-size: 0.84rem;
   color: var(--muted);
   line-height: 1.65;
-  min-height: 6.8rem;
+  flex: 1;
+  min-height: 8.5rem;
 }
 
 .project-tags,
@@ -1649,7 +1650,11 @@ section:last-of-type {
     grid-template-columns: 1fr;
   }
 
-  .project-body p,
+  .project-body p {
+    flex: none;
+    min-height: auto;
+  }
+
   .project-subtitle,
   .project-tags {
     min-height: auto;
