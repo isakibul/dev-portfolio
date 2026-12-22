@@ -12,6 +12,10 @@
     ],
     "actions": [
       {
+        "label": "Live",
+        "href": "https://hirenova.isakibul.online/"
+      },
+      {
         "label": "GitHub",
         "href": "https://github.com/isakibul/hirenova"
       },
@@ -40,6 +44,10 @@
       "Docker"
     ],
     "actions": [
+      {
+        "label": "Live",
+        "href": "https://nexa.isakibul.online/"
+      },
       {
         "label": "GitHub",
         "href": "https://github.com/isakibul/e-commerce-microservice"
