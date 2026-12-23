@@ -31,13 +31,11 @@
   },
   {
     "title": "E-Commerce Microservice",
-    "subtitle": "Dockerized microservice backend system with Kong API Gateway, Keycloak, PostgreSQL, Redis, and RabbitMQ",
-    "description": "Developed a production-aware e-commerce microservice platform with seven Node.js backend services for authentication, users, products, inventory, cart, orders, and email. The system uses Kong as the public API gateway, Keycloak for JWT/OIDC authentication, PostgreSQL for data, Redis for cart workflows, and RabbitMQ for asynchronous messaging.",
+    "subtitle": "Dockerized microservice backend system with PostgreSQL, Redis, and RabbitMQ",
+    "description": "Developed a production-aware e-commerce microservice platform with seven Node.js backend services for authentication, users, products, inventory, cart, orders, and email. The system uses PostgreSQL for data, Redis for cart workflows, and RabbitMQ for asynchronous messaging.",
     "image": "/project-cover.svg",
     "tags": [
       "Node.js",
-      "Kong",
-      "Keycloak",
       "PostgreSQL",
       "Redis",
       "RabbitMQ",
