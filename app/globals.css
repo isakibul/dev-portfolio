@@ -950,12 +950,14 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center top;
+  transform: scale(1.18);
+  transform-origin: center 15%;
   display: block;
   transition: transform 0.35s ease;
 }
 
 .identity-card:hover .avatar-frame img {
-  transform: scale(1.03);
+  transform: scale(1.22);
 }
 
 .avatar-scanline {
