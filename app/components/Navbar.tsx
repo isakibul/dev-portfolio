@@ -105,7 +105,7 @@ export function Navbar() {
         <div className="site-nav-inner">
           <a href="#top" className="nav-brand">
             <span className="nav-brand-hex" aria-hidden="true">
-              <i className="fa-solid fa-cube" />
+              <img src="/logo.png" alt="" className="nav-brand-logo" />
             </span>
             <span className="nav-brand-text">
               isakibul

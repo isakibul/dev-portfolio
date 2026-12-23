@@ -151,13 +151,21 @@ body {
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: var(--gradient-accent);
-  color: #031108;
+  overflow: hidden;
+  border: 1px solid var(--cyan-border);
+  background: var(--surface-solid);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.88rem;
-  box-shadow: 0 0 18px rgba(34, 197, 94, 0.35);
+  box-shadow: 0 0 18px rgba(34, 197, 94, 0.3);
+  flex-shrink: 0;
+}
+
+.nav-brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .nav-brand-accent {
