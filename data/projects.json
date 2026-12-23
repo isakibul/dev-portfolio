@@ -72,10 +72,6 @@
       {
         "label": "GitHub",
         "href": "https://github.com/isakibul/eventwave"
-      },
-      {
-        "label": "Demo",
-        "href": "https://eventwave-alpha.vercel.app/"
       }
     ]
   },
@@ -89,10 +85,6 @@
       {
         "label": "GitHub",
         "href": "https://github.com/isakibul/nextverse"
-      },
-      {
-        "label": "Demo",
-        "href": ""
       }
     ]
   }
