@@ -50,7 +50,7 @@ export function HoloIdentityCard() {
           className="identity-holo-glare"
           aria-hidden="true"
           style={{
-            background: `radial-gradient(circle at ${tilt.gx}% ${tilt.gy}%, rgba(0, 240, 255, 0.24), transparent 58%)`,
+            background: `radial-gradient(circle at ${tilt.gx}% ${tilt.gy}%, rgba(34, 197, 94, 0.24), transparent 58%)`,
           }}
         />
 
