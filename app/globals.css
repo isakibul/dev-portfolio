@@ -951,7 +951,6 @@ body {
   object-fit: cover;
   object-position: center top;
   display: block;
-  filter: contrast(1.05) saturate(0.92);
   transition: transform 0.35s ease;
 }
 

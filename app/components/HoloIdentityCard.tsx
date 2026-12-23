@@ -46,14 +46,6 @@ export function HoloIdentityCard() {
           transform: `rotateX(${tilt.rx}deg) rotateY(${tilt.ry}deg)`,
         }}
       >
-        <div
-          className="identity-holo-glare"
-          aria-hidden="true"
-          style={{
-            background: `radial-gradient(circle at ${tilt.gx}% ${tilt.gy}%, rgba(34, 197, 94, 0.24), transparent 58%)`,
-          }}
-        />
-
         <div className="identity-card-top">
           <span className="identity-chip">#001</span>
           <span className="identity-verified">
@@ -67,7 +59,6 @@ export function HoloIdentityCard() {
             src="/isakibull%20-%20full%20stack%20developer.png"
             alt="Sakibul Islam"
           />
-          <div className="avatar-scanline" aria-hidden="true" />
           <span className="corner-reticle tl" aria-hidden="true" />
           <span className="corner-reticle tr" aria-hidden="true" />
           <span className="corner-reticle bl" aria-hidden="true" />
