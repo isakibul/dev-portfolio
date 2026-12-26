@@ -126,7 +126,12 @@ export function NodeConsole({
         </button>
       </div>
 
-      <div className="console-output" role="log" aria-live="polite">
+      <div
+        className="console-output"
+        role="log"
+        aria-live="polite"
+        data-lenis-prevent
+      >
         {history.map((line, i) => (
           <div key={i} className={`console-line is-${line.type}`}>
             {line.text}

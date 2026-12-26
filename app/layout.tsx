@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import "lenis/dist/lenis.css";
 import "./globals.css";
+import { SmoothScroll } from "@/app/components/SmoothScroll";
 
 export const metadata: Metadata = {
   title: "Sakibul Islam - Dev Portfolio",
@@ -28,7 +30,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           referrerPolicy="no-referrer"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <SmoothScroll />
+        {children}
+      </body>
     </html>
   );
 }

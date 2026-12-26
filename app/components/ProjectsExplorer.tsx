@@ -177,6 +177,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
           role="dialog"
           aria-modal="true"
           aria-labelledby="inspect-modal-title"
+          data-lenis-prevent
           onClick={() => setInspected(null)}
         >
           <div
