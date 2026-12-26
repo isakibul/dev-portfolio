@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
+import Image from "next/image";
 
 export function HoloIdentityCard() {
   const cardRef = useRef<HTMLDivElement>(null);
@@ -55,9 +56,13 @@ export function HoloIdentityCard() {
         </div>
 
         <div className="avatar-frame">
-          <img
-            src="/isakibull%20-%20full%20stack%20developer.jpeg"
+          <Image
+            src="/isakibull - full stack developer.jpeg"
             alt="Sakibul Islam"
+            fill
+            sizes="(max-width: 900px) 300px, 268px"
+            priority
+            quality={82}
           />
           <span className="corner-reticle tl" aria-hidden="true" />
           <span className="corner-reticle tr" aria-hidden="true" />

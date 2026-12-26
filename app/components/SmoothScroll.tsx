@@ -6,7 +6,10 @@ import Lenis from "lenis";
 export function SmoothScroll() {
   useEffect(() => {
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (reducedMotion.matches) return;
+    const finePointer = window.matchMedia("(pointer: fine)");
+
+    // Keep native hardware-accelerated momentum scrolling on touch/mobile devices
+    if (reducedMotion.matches || !finePointer.matches) return;
 
     const lenis = new Lenis({
       autoRaf: true,

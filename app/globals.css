@@ -1,9 +1,9 @@
 :root {
   --bg: #040a07;
   --bg-elevated: #08130e;
-  --surface: rgba(10, 22, 16, 0.74);
+  --surface: rgba(10, 22, 16, 0.92);
   --surface-solid: #0a1610;
-  --surface-hover: rgba(14, 30, 22, 0.88);
+  --surface-hover: rgba(14, 30, 22, 0.96);
   --surface-muted: rgba(255, 255, 255, 0.04);
 
   --text: #f0fdf4;
@@ -92,26 +92,35 @@ body {
 .bg-orb {
   position: fixed;
   border-radius: 50%;
-  filter: blur(110px);
   pointer-events: none;
   z-index: -1;
-  opacity: 0.42;
+  opacity: 0.55;
 }
 
 .bg-orb-cyan {
-  width: 480px;
-  height: 480px;
-  top: -160px;
-  left: -120px;
-  background: radial-gradient(circle, rgba(34, 197, 94, 0.34), transparent 70%);
+  width: 720px;
+  height: 720px;
+  top: -260px;
+  left: -220px;
+  background: radial-gradient(
+    circle,
+    rgba(34, 197, 94, 0.24) 0%,
+    rgba(34, 197, 94, 0.08) 38%,
+    transparent 70%
+  );
 }
 
 .bg-orb-violet {
-  width: 540px;
-  height: 540px;
-  top: 22%;
-  right: -180px;
-  background: radial-gradient(circle, rgba(20, 184, 166, 0.28), transparent 70%);
+  width: 780px;
+  height: 780px;
+  top: 16%;
+  right: -280px;
+  background: radial-gradient(
+    circle,
+    rgba(20, 184, 166, 0.2) 0%,
+    rgba(20, 184, 166, 0.06) 38%,
+    transparent 70%
+  );
 }
 
 /* ── Top Glassmorphic Navbar ── */
@@ -119,9 +128,9 @@ body {
   position: sticky;
   top: 0;
   z-index: 40;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  background: rgba(4, 10, 7, 0.76);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(4, 10, 7, 0.84);
   border-bottom: 1px solid var(--border);
 }
 
@@ -883,15 +892,14 @@ body {
   border-radius: 20px;
   background: linear-gradient(
     160deg,
-    rgba(12, 30, 20, 0.9) 0%,
-    rgba(6, 15, 10, 0.94) 100%
+    rgba(12, 30, 20, 0.96) 0%,
+    rgba(6, 15, 10, 0.98) 100%
   );
   border: 1px solid rgba(34, 197, 94, 0.28);
   box-shadow:
     var(--shadow-card),
-    0 0 42px rgba(34, 197, 94, 0.14),
+    0 0 36px rgba(34, 197, 94, 0.12),
     inset 0 1px 0 rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(18px);
   transition:
     transform 0.28s ease,
     border-color 0.28s ease,
@@ -1120,9 +1128,9 @@ section:last-of-type {
   border-radius: 18px;
   padding: 1.65rem;
   box-shadow: var(--shadow-card);
-  backdrop-filter: blur(16px);
   display: flex;
   flex-direction: column;
+  contain: layout style;
   transition: border-color 0.22s ease;
 }
 
@@ -1364,8 +1372,8 @@ section:last-of-type {
   display: flex;
   flex-direction: column;
   min-height: 100%;
-  backdrop-filter: blur(16px);
   box-shadow: var(--shadow-card);
+  contain: layout style;
   transition:
     transform 0.24s ease,
     border-color 0.24s ease,
@@ -1426,10 +1434,9 @@ section:last-of-type {
   letter-spacing: 0.1em;
   padding: 0.28rem 0.6rem;
   border-radius: 6px;
-  background: rgba(4, 10, 7, 0.8);
+  background: rgba(4, 10, 7, 0.88);
   border: 1px solid var(--cyan-border);
   color: var(--cyan);
-  backdrop-filter: blur(8px);
 }
 
 .project-overlay {
@@ -1821,7 +1828,6 @@ section:last-of-type {
 .identity-card {
   overflow: hidden;
   transform-style: preserve-3d;
-  will-change: transform;
 }
 
 .identity-holo-glare {
@@ -1864,8 +1870,7 @@ section:last-of-type {
   overflow: hidden;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  background: rgba(8, 19, 14, 0.7);
-  backdrop-filter: blur(12px);
+  background: rgba(8, 19, 14, 0.9);
   padding: 0.85rem 0;
 }
 
@@ -1948,8 +1953,8 @@ section:last-of-type {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
-  backdrop-filter: blur(16px);
   box-shadow: var(--shadow-card);
+  contain: layout style;
   transition:
     transform 0.22s ease,
     border-color 0.22s ease,
@@ -2115,9 +2120,8 @@ section:last-of-type {
   padding: 0.36rem 0.68rem;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.22);
-  background: rgba(4, 10, 7, 0.8);
+  background: rgba(4, 10, 7, 0.88);
   color: #ffffff;
-  backdrop-filter: blur(8px);
   cursor: pointer;
   transition: all 0.18s ease;
 }
@@ -2170,14 +2174,14 @@ section:last-of-type {
 
 /* ── Interactive Node Console ── */
 .console-card {
-  background: rgba(6, 15, 10, 0.9);
+  background: rgba(6, 15, 10, 0.95);
   border: 1px solid var(--border-strong);
   border-radius: 18px;
   overflow: hidden;
   box-shadow:
     var(--shadow-card),
     0 0 36px rgba(34, 197, 94, 0.1);
-  backdrop-filter: blur(18px);
+  contain: layout style;
 }
 
 .console-topbar {
@@ -2376,6 +2380,25 @@ section:last-of-type {
 }
 
 @media (max-width: 900px) {
+  .site-nav {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(4, 10, 7, 0.96);
+  }
+
+  .bg-grid {
+    mask-image: none;
+    -webkit-mask-image: none;
+    opacity: 0.45;
+  }
+
+  .info-card,
+  .pillar-card,
+  .project-card,
+  .console-card {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  }
+
   .mobile-bottom-tabs {
     position: fixed;
     bottom: 0;
@@ -2386,11 +2409,9 @@ section:last-of-type {
     grid-template-columns: repeat(5, 1fr);
     align-items: center;
     padding: 0.45rem 0.35rem calc(0.5rem + env(safe-area-inset-bottom, 0px));
-    background: rgba(4, 11, 7, 0.92);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: rgba(4, 11, 7, 0.97);
     border-top: 1px solid var(--border);
-    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.4);
   }
 
   .mobile-tab-item {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 const EMAIL = "isakibul108@gmail.com";
 
@@ -105,7 +106,14 @@ export function Navbar() {
         <div className="site-nav-inner">
           <a href="#top" className="nav-brand">
             <span className="nav-brand-hex" aria-hidden="true">
-              <img src="/logo.png" alt="" className="nav-brand-logo" />
+              <Image
+                src="/logo.png"
+                alt=""
+                width={32}
+                height={32}
+                className="nav-brand-logo"
+                priority
+              />
             </span>
             <span className="nav-brand-text">
               isakibul
