@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { Icon } from "@/app/components/Icon";
 
 export interface ProjectAction {
   label: string;
@@ -114,7 +115,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
                 className="project-inspect-btn"
                 onClick={() => setInspected(project)}
               >
-                <i className="fa-solid fa-expand" aria-hidden="true" />
+                <Icon name="expand" />
                 <span>Inspect</span>
               </button>
             </div>
@@ -149,10 +150,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
                       rel="noopener noreferrer"
                     >
                       <span>{action.label}</span>
-                      <i
-                        className="fa-solid fa-arrow-up-right-from-square"
-                        aria-hidden="true"
-                      />
+                      <Icon name="arrow-up-right-from-square" />
                     </a>
                   ) : (
                     <span
@@ -161,7 +159,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
                       aria-disabled="true"
                     >
                       <span>{action.label}</span>
-                      <i className="fa-solid fa-lock" aria-hidden="true" />
+                      <Icon name="lock" />
                     </span>
                   ),
                 )}
@@ -197,7 +195,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
                 aria-label="Close specification modal"
                 onClick={() => setInspected(null)}
               >
-                <i className="fa-solid fa-xmark" aria-hidden="true" />
+                <Icon name="xmark" />
               </button>
             </div>
 
@@ -227,10 +225,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
                     rel="noopener noreferrer"
                   >
                     <span>{action.label}</span>
-                    <i
-                      className="fa-solid fa-arrow-up-right-from-square"
-                      aria-hidden="true"
-                    />
+                    <Icon name="arrow-up-right-from-square" />
                   </a>
                 ) : (
                   <span
@@ -239,7 +234,7 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
                     aria-disabled="true"
                   >
                     <span>{action.label}</span>
-                    <i className="fa-solid fa-lock" aria-hidden="true" />
+                    <Icon name="lock" />
                   </span>
                 ),
               )}

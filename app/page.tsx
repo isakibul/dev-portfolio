@@ -7,6 +7,7 @@ import { HoloIdentityCard } from "@/app/components/HoloIdentityCard";
 import { ProtocolTicker } from "@/app/components/ProtocolTicker";
 import { ProjectsExplorer } from "@/app/components/ProjectsExplorer";
 import { NodeConsole } from "@/app/components/NodeConsole";
+import { Icon } from "@/app/components/Icon";
 
 const PROTOCOL_PILLARS = [
   {
@@ -69,12 +70,12 @@ export default function Home() {
                 className="btn btn-primary btn-resume"
               >
                 <span className="btn-resume-icon" aria-hidden="true">
-                  <i className="fa-solid fa-file-arrow-down" />
+                  <Icon name="file-arrow-down" />
                 </span>
                 <span className="btn-resume-label">View Resume</span>
                 <span className="btn-resume-meta" aria-hidden="true">
                   PDF
-                  <i className="fa-solid fa-arrow-up-right-from-square" />
+                  <Icon name="arrow-up-right-from-square" />
                 </span>
               </a>
               <a
@@ -84,12 +85,12 @@ export default function Home() {
                 className="btn btn-whatsapp"
               >
                 <span className="btn-whatsapp-icon" aria-hidden="true">
-                  <i className="fa-brands fa-whatsapp" />
+                  <Icon name="whatsapp" />
                 </span>
                 <span className="btn-whatsapp-label">Contact via WhatsApp</span>
                 <span className="btn-whatsapp-meta" aria-hidden="true">
                   LIVE
-                  <i className="fa-solid fa-arrow-up-right-from-square" />
+                  <Icon name="arrow-up-right-from-square" />
                 </span>
               </a>
             </div>
@@ -120,7 +121,7 @@ export default function Home() {
               >
                 <div className="pillar-top">
                   <span className="pillar-icon">
-                    <i className={pillar.icon} aria-hidden="true" />
+                    <Icon name={pillar.icon} />
                   </span>
                 </div>
                 <h3>{pillar.title}</h3>
@@ -148,7 +149,7 @@ export default function Home() {
             <div className="info-card">
               <div className="info-card-header">
                 <h3>
-                  <i className="fa-solid fa-microchip" aria-hidden="true" />
+                  <Icon name="microchip" />
                   Technical Capabilities
                 </h3>
                 <span className="card-badge">{skills.length} MODULES</span>
@@ -156,7 +157,7 @@ export default function Home() {
               <div className="skills-grid" id="skillsContainer">
                 {skills.map((skill) => (
                   <span key={skill.name} className="skill-tag">
-                    <i className={skill.icon} aria-hidden="true" />
+                    <Icon name={skill.icon} />
                     <span>{skill.name}</span>
                   </span>
                 ))}
@@ -166,7 +167,7 @@ export default function Home() {
             <div className="info-card" id="contact">
               <div className="info-card-header">
                 <h3>
-                  <i className="fa-solid fa-satellite-dish" aria-hidden="true" />
+                  <Icon name="satellite-dish" />
                   Professional Contact
                 </h3>
                 <span className="card-badge is-live">ONLINE</span>
@@ -180,7 +181,7 @@ export default function Home() {
                   className="social-link"
                   aria-label="GitHub"
                 >
-                  <i className="fa-brands fa-github" aria-hidden="true" />
+                  <Icon name="github" />
                   <span>GitHub</span>
                 </a>
                 <a
@@ -190,7 +191,7 @@ export default function Home() {
                   className="social-link"
                   aria-label="LinkedIn"
                 >
-                  <i className="fa-brands fa-linkedin-in" aria-hidden="true" />
+                  <Icon name="linkedin-in" />
                   <span>LinkedIn</span>
                 </a>
                 <a
@@ -200,7 +201,7 @@ export default function Home() {
                   className="social-link"
                   aria-label="Instagram"
                 >
-                  <i className="fa-brands fa-instagram" aria-hidden="true" />
+                  <Icon name="instagram" />
                   <span>Instagram</span>
                 </a>
               </div>
@@ -208,7 +209,7 @@ export default function Home() {
               <div className="contact-rows">
                 <div className="contact-row">
                   <div className="contact-row-left">
-                    <i className="fa-solid fa-envelope" aria-hidden="true" />
+                    <Icon name="envelope" />
                     <a href="mailto:isakibul108@gmail.com">
                       isakibul108@gmail.com
                     </a>
@@ -217,10 +218,7 @@ export default function Home() {
                 </div>
                 <div className="contact-row">
                   <div className="contact-row-left">
-                    <i
-                      className="fa-solid fa-location-dot"
-                      aria-hidden="true"
-                    />
+                    <Icon name="location-dot" />
                     <span>Bogura, Bangladesh</span>
                   </div>
                   <span className="coord-tag">UTC+6</span>
@@ -258,7 +256,7 @@ export default function Home() {
           </div>
           <a href="#top" className="footer-top-link">
             <span>BACK TO TOP</span>
-            <i className="fa-solid fa-arrow-up" aria-hidden="true" />
+            <Icon name="arrow-up" />
           </a>
         </footer>
       </div>

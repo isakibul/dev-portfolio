@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Icon } from "@/app/components/Icon";
 
 export function CopyEmailButton({ email }: { email: string }) {
   const [copied, setCopied] = useState(false);
@@ -22,10 +23,7 @@ export function CopyEmailButton({ email }: { email: string }) {
       className={`copy-chip ${copied ? "is-copied" : ""}`}
       aria-label="Copy email address"
     >
-      <i
-        className={copied ? "fa-solid fa-check" : "fa-regular fa-copy"}
-        aria-hidden="true"
-      />
+      <Icon name={copied ? "check" : "copy"} />
       <span>{copied ? "Copied" : "Copy"}</span>
     </button>
   );

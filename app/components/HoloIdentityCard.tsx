@@ -2,6 +2,7 @@
 
 import { useState, useRef } from "react";
 import Image from "next/image";
+import { Icon } from "@/app/components/Icon";
 
 export function HoloIdentityCard() {
   const cardRef = useRef<HTMLDivElement>(null);
@@ -50,7 +51,7 @@ export function HoloIdentityCard() {
         <div className="identity-card-top">
           <span className="identity-chip">#001</span>
           <span className="identity-verified">
-            <i className="fa-solid fa-shield-halved" aria-hidden="true" />
+            <Icon name="shield-halved" />
             VERIFIED
           </span>
         </div>
@@ -62,7 +63,7 @@ export function HoloIdentityCard() {
             fill
             sizes="(max-width: 900px) 300px, 268px"
             priority
-            quality={82}
+            unoptimized
           />
           <span className="corner-reticle tl" aria-hidden="true" />
           <span className="corner-reticle tr" aria-hidden="true" />

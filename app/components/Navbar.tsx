@@ -2,15 +2,16 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { Icon } from "@/app/components/Icon";
 
 const EMAIL = "isakibul108@gmail.com";
 
 const NAV_ITEMS = [
-  { id: "top", idx: "00", label: "Overview", shortLabel: "Home", icon: "fa-solid fa-house" },
-  { id: "architecture", idx: "01", label: "Protocols", shortLabel: "Focus", icon: "fa-solid fa-layer-group" },
-  { id: "about", idx: "02", label: "Stack", shortLabel: "Stack", icon: "fa-solid fa-microchip" },
-  { id: "projects", idx: "03", label: "Deployments", shortLabel: "Builds", icon: "fa-solid fa-rocket" },
-  { id: "console", idx: "04", label: "Console", shortLabel: "CLI", icon: "fa-solid fa-terminal" },
+  { id: "top", idx: "00", label: "Overview", shortLabel: "Home", icon: "house" },
+  { id: "architecture", idx: "01", label: "Protocols", shortLabel: "Focus", icon: "layer-group" },
+  { id: "about", idx: "02", label: "Stack", shortLabel: "Stack", icon: "microchip" },
+  { id: "projects", idx: "03", label: "Deployments", shortLabel: "Builds", icon: "rocket" },
+  { id: "console", idx: "04", label: "Console", shortLabel: "CLI", icon: "terminal" },
 ];
 
 export function Navbar() {
@@ -40,54 +41,40 @@ export function Navbar() {
     const sectionIds = NAV_ITEMS.filter((item) => item.id !== "top").map(
       (item) => item.id,
     );
+    const visible = new Set<string>();
 
-    let rafId = 0;
-
-    const updateActive = () => {
-      rafId = 0;
-
-      if (window.scrollY < 100) {
-        setActiveId("top");
-        return;
-      }
-
-      const nearBottom =
-        window.innerHeight + window.scrollY >=
-        document.documentElement.scrollHeight - 24;
-      if (nearBottom) {
-        setActiveId(sectionIds[sectionIds.length - 1] ?? "top");
-        return;
-      }
-
-      const triggerY = Math.min(window.innerHeight * 0.35, 240);
-      let current = "top";
-
-      for (const id of sectionIds) {
-        const el = document.getElementById(id);
-        if (!el) continue;
-        if (el.getBoundingClientRect().top <= triggerY) {
-          current = id;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            visible.add(entry.target.id);
+          } else {
+            visible.delete(entry.target.id);
+          }
         }
-      }
 
-      setActiveId(current);
-    };
+        if (window.scrollY < 100) {
+          setActiveId("top");
+          return;
+        }
 
-    const onScroll = () => {
-      if (!rafId) {
-        rafId = window.requestAnimationFrame(updateActive);
-      }
-    };
+        const active = sectionIds.find((id) => visible.has(id));
+        if (active) {
+          setActiveId(active);
+        }
+      },
+      {
+        rootMargin: "-25% 0px -55% 0px",
+        threshold: 0,
+      },
+    );
 
-    updateActive();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll, { passive: true });
+    for (const id of sectionIds) {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    }
 
-    return () => {
-      if (rafId) window.cancelAnimationFrame(rafId);
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
+    return () => observer.disconnect();
   }, []);
 
   const handleCopyEmail = async () => {
@@ -113,11 +100,10 @@ export function Navbar() {
                 height={32}
                 className="nav-brand-logo"
                 priority
+                unoptimized
               />
             </span>
-            <span className="nav-brand-text">
-              isakibul
-            </span>
+            <span className="nav-brand-text">isakibul</span>
           </a>
 
           <div className="nav-links">
@@ -140,7 +126,7 @@ export function Navbar() {
               className="btn-connect"
               onClick={() => setModalOpen(true)}
             >
-              <i className="fa-solid fa-bolt" aria-hidden="true" />
+              <Icon name="bolt" />
               <span>Connect</span>
             </button>
           </div>
@@ -157,7 +143,7 @@ export function Navbar() {
             className={`mobile-tab-item ${activeId === item.id ? "is-active" : ""}`}
             aria-current={activeId === item.id ? "page" : undefined}
           >
-            <i className={item.icon} aria-hidden="true" />
+            <Icon name={item.icon} />
             <span>{item.shortLabel}</span>
           </a>
         ))}
@@ -181,7 +167,7 @@ export function Navbar() {
                 aria-label="Close modal"
                 onClick={() => setModalOpen(false)}
               >
-                <i className="fa-solid fa-xmark" aria-hidden="true" />
+                <Icon name="xmark" />
               </button>
             </div>
 
@@ -198,7 +184,7 @@ export function Navbar() {
                 className="connect-option"
               >
                 <span className="connect-option-icon is-emerald">
-                  <i className="fa-brands fa-whatsapp" aria-hidden="true" />
+                  <Icon name="whatsapp" />
                 </span>
                 <span className="connect-option-body">
                   <strong>WhatsApp Direct</strong>
@@ -213,7 +199,7 @@ export function Navbar() {
                 onClick={handleCopyEmail}
               >
                 <span className="connect-option-icon is-cyan">
-                  <i className="fa-solid fa-envelope" aria-hidden="true" />
+                  <Icon name="envelope" />
                 </span>
                 <span className="connect-option-body">
                   <strong>{EMAIL}</strong>
@@ -235,15 +221,15 @@ export function Navbar() {
                 className="connect-option"
               >
                 <span className="connect-option-icon is-violet">
-                  <i className="fa-brands fa-github" aria-hidden="true" />
+                  <Icon name="github" />
                 </span>
                 <span className="connect-option-body">
                   <strong>GitHub</strong>
                   <span>github.com/isakibul</span>
                 </span>
-                <i
-                  className="fa-solid fa-arrow-up-right-from-square connect-option-arrow"
-                  aria-hidden="true"
+                <Icon
+                  name="arrow-up-right-from-square"
+                  className="connect-option-arrow"
                 />
               </a>
 
@@ -254,15 +240,15 @@ export function Navbar() {
                 className="connect-option"
               >
                 <span className="connect-option-icon is-blue">
-                  <i className="fa-brands fa-linkedin-in" aria-hidden="true" />
+                  <Icon name="linkedin-in" />
                 </span>
                 <span className="connect-option-body">
                   <strong>LinkedIn</strong>
                   <span>linkedin.com/in/isakibul</span>
                 </span>
-                <i
-                  className="fa-solid fa-arrow-up-right-from-square connect-option-arrow"
-                  aria-hidden="true"
+                <Icon
+                  name="arrow-up-right-from-square"
+                  className="connect-option-arrow"
                 />
               </a>
             </div>
