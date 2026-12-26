@@ -106,7 +106,15 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
         {filtered.map((project, index) => (
           <article key={project.title} className="project-card">
             <div className="project-img-wrap">
-              <img src={project.image} alt={project.title} loading="lazy" />
+              <img
+                src={project.image}
+                alt={project.title}
+                loading="lazy"
+                data-parallax=""
+                data-parallax-mode="media"
+                data-parallax-speed="-0.07"
+                data-parallax-max="22"
+              />
               <div className="project-img-scrim" aria-hidden="true" />
               <span className="project-index-badge">BUILD_0{index + 1}</span>
               <button
