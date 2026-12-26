@@ -56,7 +56,7 @@ export function HoloIdentityCard() {
 
         <div className="avatar-frame">
           <img
-            src="/isakibull%20-%20full%20stack%20developer.png"
+            src="/isakibull%20-%20full%20stack%20developer.jpeg"
             alt="Sakibul Islam"
           />
           <span className="corner-reticle tl" aria-hidden="true" />
