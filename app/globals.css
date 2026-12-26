@@ -1901,7 +1901,7 @@ section:last-of-type {
     rgba(10, 26, 17, 0.92) 50%,
     rgba(6, 15, 10, 0.96) 100%
   );
-  padding: 1.45rem 0;
+  padding: 1.05rem 0;
 }
 
 .protocol-ticker::before,
@@ -1910,7 +1910,7 @@ section:last-of-type {
   position: absolute;
   top: 0;
   bottom: 0;
-  width: 140px;
+  width: 110px;
   z-index: 2;
   pointer-events: none;
 }
@@ -1928,7 +1928,7 @@ section:last-of-type {
 .ticker-track {
   display: flex;
   align-items: center;
-  gap: 1.35rem;
+  gap: 1.05rem;
   width: max-content;
   animation: ticker-scroll 36s linear infinite;
 }
@@ -1949,15 +1949,15 @@ section:last-of-type {
 .ticker-item {
   display: inline-flex;
   align-items: center;
-  gap: 1.35rem;
+  gap: 1.05rem;
   white-space: nowrap;
 }
 
 .ticker-pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.72rem;
-  padding: 0.62rem 1.15rem;
+  gap: 0.55rem;
+  padding: 0.44rem 0.9rem;
   border-radius: 999px;
   background: rgba(14, 32, 22, 0.85);
   border: 1px solid rgba(74, 222, 128, 0.2);
@@ -1980,27 +1980,27 @@ section:last-of-type {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
   background: rgba(34, 197, 94, 0.14);
   border: 1px solid rgba(34, 197, 94, 0.32);
   color: var(--cyan);
-  font-size: 0.92rem;
+  font-size: 0.78rem;
 }
 
 .ticker-label {
   font-family: var(--font-display);
-  font-size: clamp(0.95rem, 1.3vw, 1.12rem);
+  font-size: clamp(0.82rem, 1.05vw, 0.92rem);
   font-weight: 700;
   letter-spacing: 0.02em;
   color: #ecfdf5;
 }
 
 .ticker-sep {
-  width: 6px;
-  height: 6px;
-  border-radius: 2px;
+  width: 5px;
+  height: 5px;
+  border-radius: 1.5px;
   transform: rotate(45deg);
   background: rgba(74, 222, 128, 0.45);
   flex-shrink: 0;
@@ -2008,23 +2008,23 @@ section:last-of-type {
 
 @media (max-width: 600px) {
   .protocol-ticker {
-    padding: 1.15rem 0;
+    padding: 0.9rem 0;
   }
 
   .protocol-ticker::before,
   .protocol-ticker::after {
-    width: 64px;
+    width: 56px;
   }
 
   .ticker-pill {
-    padding: 0.5rem 0.95rem;
-    gap: 0.55rem;
+    padding: 0.38rem 0.78rem;
+    gap: 0.45rem;
   }
 
   .ticker-icon {
-    width: 24px;
-    height: 24px;
-    font-size: 0.82rem;
+    width: 20px;
+    height: 20px;
+    font-size: 0.72rem;
   }
 }
 
