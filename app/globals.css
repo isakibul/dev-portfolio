@@ -1893,10 +1893,15 @@ section:last-of-type {
 .protocol-ticker {
   position: relative;
   overflow: hidden;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  background: rgba(8, 19, 14, 0.9);
-  padding: 0.85rem 0;
+  border-top: 1px solid rgba(34, 197, 94, 0.22);
+  border-bottom: 1px solid rgba(34, 197, 94, 0.22);
+  background: linear-gradient(
+    90deg,
+    rgba(6, 15, 10, 0.96) 0%,
+    rgba(10, 26, 17, 0.92) 50%,
+    rgba(6, 15, 10, 0.96) 100%
+  );
+  padding: 1.45rem 0;
 }
 
 .protocol-ticker::before,
@@ -1905,27 +1910,27 @@ section:last-of-type {
   position: absolute;
   top: 0;
   bottom: 0;
-  width: 90px;
+  width: 140px;
   z-index: 2;
   pointer-events: none;
 }
 
 .protocol-ticker::before {
   left: 0;
-  background: linear-gradient(90deg, var(--bg), transparent);
+  background: linear-gradient(90deg, var(--bg) 15%, transparent);
 }
 
 .protocol-ticker::after {
   right: 0;
-  background: linear-gradient(270deg, var(--bg), transparent);
+  background: linear-gradient(270deg, var(--bg) 15%, transparent);
 }
 
 .ticker-track {
   display: flex;
   align-items: center;
-  gap: 2.2rem;
+  gap: 1.35rem;
   width: max-content;
-  animation: ticker-scroll 34s linear infinite;
+  animation: ticker-scroll 36s linear infinite;
 }
 
 .protocol-ticker:hover .ticker-track {
@@ -1934,32 +1939,93 @@ section:last-of-type {
 
 @keyframes ticker-scroll {
   from {
-    transform: translateX(0);
+    transform: translate3d(0, 0, 0);
   }
   to {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
 .ticker-item {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--muted);
+  gap: 1.35rem;
   white-space: nowrap;
 }
 
-.ticker-dot {
-  width: 5px;
-  height: 5px;
+.ticker-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.72rem;
+  padding: 0.62rem 1.15rem;
+  border-radius: 999px;
+  background: rgba(14, 32, 22, 0.85);
+  border: 1px solid rgba(74, 222, 128, 0.2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.ticker-pill:hover {
+  border-color: rgba(74, 222, 128, 0.55);
+  background: rgba(20, 46, 31, 0.95);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.18);
+}
+
+.ticker-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
-  background: var(--cyan);
-  box-shadow: 0 0 8px rgba(34, 197, 94, 0.8);
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.32);
+  color: var(--cyan);
+  font-size: 0.92rem;
+}
+
+.ticker-label {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.3vw, 1.12rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #ecfdf5;
+}
+
+.ticker-sep {
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: rgba(74, 222, 128, 0.45);
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .protocol-ticker {
+    padding: 1.15rem 0;
+  }
+
+  .protocol-ticker::before,
+  .protocol-ticker::after {
+    width: 64px;
+  }
+
+  .ticker-pill {
+    padding: 0.5rem 0.95rem;
+    gap: 0.55rem;
+  }
+
+  .ticker-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 0.82rem;
+  }
 }
 
 /* ── Core Protocol Pillars ── */
