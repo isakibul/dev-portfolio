@@ -47,7 +47,10 @@ export default function Home() {
         <header className="hero">
           <div className="hero-content">
             <h1>
-              <span className="hero-title-prefix">Backend-Focused</span>
+              <span className="hero-title-prefix">
+                Hi, I&apos;m{" "}
+                <span className="hero-name-highlight">Sakibul Islam</span>
+              </span>
               <br />
               <em className="hero-gradient-text">Full-Stack</em>
               <br />
