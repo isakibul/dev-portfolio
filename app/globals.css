@@ -531,11 +531,11 @@ body {
 
 .hero-title-prefix {
   display: inline-block;
-  font-size: 0.48em;
+  font-size: clamp(0.95rem, 1.9vw, 1.45rem);
   font-weight: 600;
   color: #94a89c;
-  letter-spacing: -0.015em;
-  margin-bottom: 0.25rem;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.35rem;
 }
 
 .hero-name-highlight {
