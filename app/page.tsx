@@ -46,12 +46,11 @@ export default function Home() {
         {/* Hero */}
         <header className="hero">
           <div className="hero-content">
+            <p className="hero-title-prefix">
+              Hi, I&apos;m{" "}
+              <span className="hero-name-highlight">Sakibul Islam</span>
+            </p>
             <h1>
-              <span className="hero-title-prefix">
-                Hi, I&apos;m{" "}
-                <span className="hero-name-highlight">Sakibul Islam</span>
-              </span>
-              <br />
               <em className="hero-gradient-text">Full-Stack</em>
               <br />
               Developer
