@@ -42,68 +42,70 @@ export default function Home() {
 
       <Navbar />
 
-      <div className="site-wrapper">
-        {/* Hero */}
-        <header className="hero">
-          <div className="hero-content">
-            <p className="hero-title-prefix">
-              Hi, I&apos;m{" "}
-              <span className="hero-name-highlight">Sakibul Islam</span>
-            </p>
-            <h1>
-              <em className="hero-gradient-text">Full-Stack</em>
-              <br />
-              Developer
-            </h1>
+      <div className="above-fold">
+        <div className="site-wrapper">
+          {/* Hero */}
+          <header className="hero">
+            <div className="hero-content">
+              <p className="hero-title-prefix">
+                Hi, I&apos;m{" "}
+                <span className="hero-name-highlight">Sakibul Islam</span>
+              </p>
+              <h1>
+                <em className="hero-gradient-text">Full-Stack</em>
+                <br />
+                Developer
+              </h1>
 
-            <p className="hero-desc">
-              I design and develop scalable, maintainable web applications with
-              a focus on backend architecture, API design, and applied{" "}
-              <strong>AI integration</strong>.
-            </p>
+              <p className="hero-desc">
+                I design and develop scalable, maintainable web applications with
+                a focus on backend architecture, API design, and applied{" "}
+                <strong>AI integration</strong>.
+              </p>
 
-            <div className="hero-actions">
-              <a
-                href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary btn-resume"
-              >
-                <span className="btn-resume-icon" aria-hidden="true">
-                  <Icon name="file-arrow-down" />
-                </span>
-                <span className="btn-resume-label">View Resume</span>
-                <span className="btn-resume-meta" aria-hidden="true">
-                  PDF
-                  <Icon name="arrow-up-right-from-square" />
-                </span>
-              </a>
-              <a
-                href="https://wa.me/8801780775100"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-whatsapp"
-              >
-                <span className="btn-whatsapp-icon" aria-hidden="true">
-                  <Icon name="whatsapp" />
-                </span>
-                <span className="btn-whatsapp-label">Contact via WhatsApp</span>
-                <span className="btn-whatsapp-meta" aria-hidden="true">
-                  LIVE
-                  <Icon name="arrow-up-right-from-square" />
-                </span>
-              </a>
+              <div className="hero-actions">
+                <a
+                  href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary btn-resume"
+                >
+                  <span className="btn-resume-icon" aria-hidden="true">
+                    <Icon name="file-arrow-down" />
+                  </span>
+                  <span className="btn-resume-label">View Resume</span>
+                  <span className="btn-resume-meta" aria-hidden="true">
+                    PDF
+                    <Icon name="arrow-up-right-from-square" />
+                  </span>
+                </a>
+                <a
+                  href="https://wa.me/8801780775100"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-whatsapp"
+                >
+                  <span className="btn-whatsapp-icon" aria-hidden="true">
+                    <Icon name="whatsapp" />
+                  </span>
+                  <span className="btn-whatsapp-label">Contact via WhatsApp</span>
+                  <span className="btn-whatsapp-meta" aria-hidden="true">
+                    LIVE
+                    <Icon name="arrow-up-right-from-square" />
+                  </span>
+                </a>
+              </div>
             </div>
-          </div>
 
-          <div className="hero-photo">
-            <HoloIdentityCard />
-          </div>
-        </header>
+            <div className="hero-photo">
+              <HoloIdentityCard />
+            </div>
+          </header>
+        </div>
+
+        {/* Infinite Protocol Ticker */}
+        <ProtocolTicker skills={skills} />
       </div>
-
-      {/* Infinite Protocol Ticker */}
-      <ProtocolTicker skills={skills} />
 
       <div className="site-wrapper">
         {/* Core Protocol Architecture Pillars */}

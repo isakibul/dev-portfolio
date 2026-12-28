@@ -459,14 +459,29 @@ body {
   padding: 0 2rem;
 }
 
+/* ── Above the Fold (Nav + Hero + Marquee = 100vh) ── */
+.above-fold {
+  min-height: calc(100vh - 61px);
+  min-height: calc(100svh - 61px);
+  display: flex;
+  flex-direction: column;
+}
+
+.above-fold > .site-wrapper {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
 /* ── Hero ── */
 .hero {
-  padding: 4.5rem 0 4.5rem;
+  width: 100%;
+  padding: 3rem 0;
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) auto;
   gap: 3.5rem;
   align-items: start;
-  border-bottom: 1px solid var(--border);
   animation: fadeUp 0.65s ease both;
 }
 
@@ -2587,6 +2602,11 @@ section:last-of-type {
   .btn-connect {
     padding: 0.4rem 0.78rem;
     font-size: 0.66rem;
+  }
+
+  .above-fold {
+    min-height: calc(100vh - 53px);
+    min-height: calc(100svh - 53px);
   }
 
   .hero {
