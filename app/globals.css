@@ -1695,19 +1695,6 @@ section:last-of-type {
   gap: 0.6rem;
 }
 
-.footer-brand-mark {
-  width: 26px;
-  height: 26px;
-  border-radius: 7px;
-  overflow: hidden;
-  border: 1px solid var(--cyan-border);
-  background: var(--surface-solid);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
 .footer-name {
   color: var(--text);
   font-weight: 600;

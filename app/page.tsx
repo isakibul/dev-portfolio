@@ -1,4 +1,3 @@
-import Image from "next/image";
 import skills from "@/data/skills.json";
 import projects from "@/data/projects.json";
 import { Navbar } from "@/app/components/Navbar";
@@ -256,16 +255,6 @@ export default function Home() {
       <footer className="site-footer">
         <div className="site-footer-inner">
           <div className="footer-left">
-            <span className="footer-brand-mark" aria-hidden="true">
-              <Image
-                src="/logo.png"
-                alt=""
-                width={26}
-                height={26}
-                className="nav-brand-logo"
-                unoptimized
-              />
-            </span>
             <span className="status-dot" />
             <span className="footer-name">SAKIBUL ISLAM</span>
             <span className="footer-year">· © 2026</span>
