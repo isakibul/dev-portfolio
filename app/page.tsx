@@ -36,6 +36,7 @@ export default function Home() {
   return (
     <div className="site-root" id="top">
       {/* Ambient Background Layers */}
+      <div className="bg-grid" aria-hidden="true" />
       <div className="bg-orb bg-orb-cyan" aria-hidden="true" />
       <div className="bg-orb bg-orb-violet" aria-hidden="true" />
 
