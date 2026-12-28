@@ -248,9 +248,11 @@ export default function Home() {
 
           <NodeConsole skills={skills} projects={projects} />
         </section>
+      </div>
 
-        {/* Footer */}
-        <footer className="site-footer">
+      {/* Footer */}
+      <footer className="site-footer">
+        <div className="site-footer-inner">
           <div className="footer-left">
             <span className="status-dot" />
             <span>SAKIBUL ISLAM</span>
@@ -259,8 +261,8 @@ export default function Home() {
             <span>BACK TO TOP</span>
             <Icon name="arrow-up" />
           </a>
-        </footer>
-      </div>
+        </div>
+      </footer>
     </div>
   );
 }

@@ -1634,8 +1634,14 @@ section:last-of-type {
 
 /* ── Footer ── */
 .site-footer {
-  padding: 2rem 0 3rem;
+  width: 100%;
   border-top: 1px solid var(--border);
+}
+
+.site-footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 2rem 3rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1714,7 +1720,8 @@ section:last-of-type {
 
 @media (max-width: 600px) {
   .site-nav-inner,
-  .site-wrapper {
+  .site-wrapper,
+  .site-footer-inner {
     padding-left: 1.15rem;
     padding-right: 1.15rem;
   }
@@ -1761,7 +1768,7 @@ section:last-of-type {
     font-size: 0.58rem;
   }
 
-  .site-footer {
+  .site-footer-inner {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -2544,7 +2551,7 @@ section:last-of-type {
     font-weight: 600;
   }
 
-  .site-footer {
+  .site-footer-inner {
     padding-bottom: 5.5rem;
   }
 }
@@ -2552,7 +2559,8 @@ section:last-of-type {
 /* ── Narrow Mobile (<= 440px, including 320px–350px) ── */
 @media (max-width: 440px) {
   .site-nav-inner,
-  .site-wrapper {
+  .site-wrapper,
+  .site-footer-inner {
     padding-left: 0.9rem;
     padding-right: 0.9rem;
   }
