@@ -2,7 +2,6 @@ import skills from "@/data/skills.json";
 import projects from "@/data/projects.json";
 import { Navbar } from "@/app/components/Navbar";
 import { CopyEmailButton } from "@/app/components/CopyEmailButton";
-import { CursorGlow } from "@/app/components/CursorGlow";
 import { HoloIdentityCard } from "@/app/components/HoloIdentityCard";
 import { ProtocolTicker } from "@/app/components/ProtocolTicker";
 import { ProjectsExplorer } from "@/app/components/ProjectsExplorer";
@@ -37,10 +36,8 @@ export default function Home() {
   return (
     <div className="site-root" id="top">
       {/* Ambient Background Layers */}
-      <div className="bg-grid" aria-hidden="true" />
       <div className="bg-orb bg-orb-cyan" aria-hidden="true" />
       <div className="bg-orb bg-orb-violet" aria-hidden="true" />
-      <CursorGlow />
 
       <Navbar />
 
