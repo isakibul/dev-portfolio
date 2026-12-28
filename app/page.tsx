@@ -271,47 +271,6 @@ export default function Home() {
             <span className="footer-year">· © 2026</span>
           </div>
 
-          <div className="footer-socials" aria-label="Social links">
-            <a
-              href="https://github.com/isakibul"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer-social-btn"
-              aria-label="GitHub"
-              title="GitHub"
-            >
-              <Icon name="github" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/isakibul/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer-social-btn"
-              aria-label="LinkedIn"
-              title="LinkedIn"
-            >
-              <Icon name="linkedin-in" />
-            </a>
-            <a
-              href="https://wa.me/8801780775100"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer-social-btn"
-              aria-label="WhatsApp"
-              title="WhatsApp"
-            >
-              <Icon name="whatsapp" />
-            </a>
-            <a
-              href="mailto:isakibul108@gmail.com"
-              className="footer-social-btn"
-              aria-label="Email"
-              title="Email"
-            >
-              <Icon name="envelope" />
-            </a>
-          </div>
-
           <a href="#top" className="footer-top-link">
             <span>BACK TO TOP</span>
             <Icon name="arrow-up" />

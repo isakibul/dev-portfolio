@@ -1717,38 +1717,6 @@ section:last-of-type {
   color: var(--subtle);
 }
 
-.footer-socials {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.footer-social-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--muted);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.88rem;
-  text-decoration: none;
-  transition:
-    border-color 0.18s ease,
-    background 0.18s ease,
-    color 0.18s ease,
-    transform 0.18s ease;
-}
-
-.footer-social-btn:hover {
-  border-color: var(--cyan-border);
-  background: rgba(34, 197, 94, 0.12);
-  color: var(--cyan);
-  transform: translateY(-2px);
-}
-
 .footer-top-link {
   display: inline-flex;
   align-items: center;
@@ -1863,9 +1831,9 @@ section:last-of-type {
   }
 
   .site-footer-inner {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
     font-size: 0.64rem;
   }
 
