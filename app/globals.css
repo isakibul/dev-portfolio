@@ -463,6 +463,7 @@ body {
 .above-fold {
   min-height: calc(100vh - 61px);
   min-height: calc(100svh - 61px);
+  padding-bottom: 1.25rem;
   display: flex;
   flex-direction: column;
 }
