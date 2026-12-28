@@ -155,7 +155,6 @@ export function Navbar() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="connect-modal-title"
-          data-lenis-prevent
           onClick={() => setModalOpen(false)}
         >
           <div className="connect-modal" onClick={(e) => e.stopPropagation()}>

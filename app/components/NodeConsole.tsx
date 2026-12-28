@@ -130,7 +130,6 @@ export function NodeConsole({
         className="console-output"
         role="log"
         aria-live="polite"
-        data-lenis-prevent
       >
         {history.map((line, i) => (
           <div key={i} className={`console-line is-${line.type}`}>

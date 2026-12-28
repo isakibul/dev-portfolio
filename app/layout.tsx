@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Space_Grotesk, Syne } from "next/font/google";
-import "lenis/dist/lenis.css";
 import "./globals.css";
-import { SmoothScroll } from "@/app/components/SmoothScroll";
 
 const syne = Syne({
   subsets: ["latin"],
@@ -37,10 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`dark ${syne.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
-      <body>
-        <SmoothScroll />
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
