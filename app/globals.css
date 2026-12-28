@@ -465,7 +465,7 @@ body {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) auto;
   gap: 3.5rem;
-  align-items: center;
+  align-items: start;
   border-bottom: 1px solid var(--border);
   animation: fadeUp 0.65s ease both;
 }
@@ -533,9 +533,10 @@ body {
   display: inline-block;
   font-size: clamp(0.82rem, 1.35vw, 1.05rem);
   font-weight: 600;
+  line-height: 1;
   color: #94a89c;
   letter-spacing: 0.01em;
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.55rem;
 }
 
 .hero-name-highlight {
