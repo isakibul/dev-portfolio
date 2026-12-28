@@ -257,7 +257,7 @@ export default function Home() {
           <div className="footer-left">
             <span className="status-dot" />
             <span className="footer-name">SAKIBUL ISLAM</span>
-            <span className="footer-year">· © 2026</span>
+            <span className="footer-year">· © 2027</span>
           </div>
 
           <a href="#top" className="footer-top-link">
