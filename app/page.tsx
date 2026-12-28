@@ -255,102 +255,67 @@ export default function Home() {
       {/* Footer */}
       <footer className="site-footer">
         <div className="site-footer-inner">
-          <div className="footer-main">
-            <div className="footer-brand-col">
-              <a href="#top" className="footer-brand">
-                <span className="footer-brand-mark" aria-hidden="true">
-                  <Image
-                    src="/logo.png"
-                    alt=""
-                    width={28}
-                    height={28}
-                    className="nav-brand-logo"
-                    unoptimized
-                  />
-                </span>
-                <span className="footer-brand-name">Sakibul Islam</span>
-              </a>
-              <p className="footer-tagline">
-                Full-Stack Developer crafting scalable backend systems, APIs,
-                and applied AI products.
-              </p>
-              <span className="footer-status-pill">
-                <span className="status-dot" />
-                <span>OPEN FOR ROLES</span>
-              </span>
-            </div>
-
-            <div className="footer-nav-col">
-              <span className="footer-col-title">Navigation</span>
-              <div className="footer-nav-links">
-                <a href="#top">Overview</a>
-                <a href="#architecture">Protocols</a>
-                <a href="#about">Stack</a>
-                <a href="#projects">Deployments</a>
-                <a href="#console">Console</a>
-              </div>
-            </div>
-
-            <div className="footer-social-col">
-              <span className="footer-col-title">Connect</span>
-              <div className="footer-socials">
-                <a
-                  href="https://github.com/isakibul"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer-social-btn"
-                  aria-label="GitHub"
-                  title="GitHub"
-                >
-                  <Icon name="github" />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/isakibul/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer-social-btn"
-                  aria-label="LinkedIn"
-                  title="LinkedIn"
-                >
-                  <Icon name="linkedin-in" />
-                </a>
-                <a
-                  href="https://wa.me/8801780775100"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="footer-social-btn"
-                  aria-label="WhatsApp"
-                  title="WhatsApp"
-                >
-                  <Icon name="whatsapp" />
-                </a>
-                <a
-                  href="mailto:isakibul108@gmail.com"
-                  className="footer-social-btn"
-                  aria-label="Email"
-                  title="Email"
-                >
-                  <Icon name="envelope" />
-                </a>
-              </div>
-              <a
-                href="mailto:isakibul108@gmail.com"
-                className="footer-email-link"
-              >
-                isakibul108@gmail.com
-              </a>
-            </div>
+          <div className="footer-left">
+            <span className="footer-brand-mark" aria-hidden="true">
+              <Image
+                src="/logo.png"
+                alt=""
+                width={26}
+                height={26}
+                className="nav-brand-logo"
+                unoptimized
+              />
+            </span>
+            <span className="status-dot" />
+            <span className="footer-name">SAKIBUL ISLAM</span>
+            <span className="footer-year">· © 2026</span>
           </div>
 
-          <div className="footer-bottom">
-            <span className="footer-copy">
-              © 2026 Sakibul Islam · Bogura, Bangladesh (UTC+6)
-            </span>
-            <a href="#top" className="footer-top-link">
-              <span>BACK TO TOP</span>
-              <Icon name="arrow-up" />
+          <div className="footer-socials" aria-label="Social links">
+            <a
+              href="https://github.com/isakibul"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <Icon name="github" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/isakibul/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <Icon name="linkedin-in" />
+            </a>
+            <a
+              href="https://wa.me/8801780775100"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-social-btn"
+              aria-label="WhatsApp"
+              title="WhatsApp"
+            >
+              <Icon name="whatsapp" />
+            </a>
+            <a
+              href="mailto:isakibul108@gmail.com"
+              className="footer-social-btn"
+              aria-label="Email"
+              title="Email"
+            >
+              <Icon name="envelope" />
             </a>
           </div>
+
+          <a href="#top" className="footer-top-link">
+            <span>BACK TO TOP</span>
+            <Icon name="arrow-up" />
+          </a>
         </div>
       </footer>
     </div>
