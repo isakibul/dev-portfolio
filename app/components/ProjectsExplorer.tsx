@@ -48,13 +48,8 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
               <p className="project-row-sub">{project.subtitle}</p>
 
               <div className="project-row-tags">
-                {project.tags.map((tag, idx) => (
+                {project.tags.map((tag) => (
                   <span key={tag} className="project-row-tag-item">
-                    {idx > 0 && (
-                      <span className="project-tag-dot" aria-hidden="true">
-                        ·
-                      </span>
-                    )}
                     {tag}
                   </span>
                 ))}
