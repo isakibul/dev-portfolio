@@ -149,7 +149,8 @@ export default function Home() {
           <div className="stack-chips" id="skillsContainer">
             {skills.map((skill) => (
               <span key={skill.name} className="stack-chip">
-                {skill.name}
+                <Icon name={skill.icon} className="stack-chip-icon" />
+                <span>{skill.name}</span>
               </span>
             ))}
           </div>
@@ -164,42 +165,6 @@ export default function Home() {
           </div>
 
           <NodeConsole skills={skills} projects={projects} />
-        </section>
-
-        {/* GET IN TOUCH CTA */}
-        <section id="contact" className="cta-section">
-          <div className="cta-card">
-            <span className="cta-eyebrow">GET IN TOUCH</span>
-            <h2 className="cta-heading">
-              Have an idea? <em className="serif-accent">Let&apos;s build it.</em>
-            </h2>
-            <p className="cta-desc">
-              Open to full-time roles and freelance work — reach out any way
-              that&apos;s easiest.
-            </p>
-            <div className="cta-actions">
-              <a
-                href="https://wa.me/8801780775100"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-accent"
-              >
-                <span>WhatsApp Me</span>
-                <Icon name="arrow-right" />
-              </a>
-              <a href="mailto:isakibul108@gmail.com" className="btn-ghost">
-                Email
-              </a>
-              <a
-                href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-ghost"
-              >
-                Resume
-              </a>
-            </div>
-          </div>
         </section>
 
         {/* Footer */}
