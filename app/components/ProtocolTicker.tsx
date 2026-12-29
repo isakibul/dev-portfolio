@@ -16,16 +16,18 @@ export function ProtocolTicker({ skills }: { skills: SkillItem[] }) {
 
   return (
     <div className="minimal-marquee" aria-label="Core technology stack">
-      <div className="marquee-track">
-        {[...items, ...items].map((item, i) => (
-          <span key={`${item.name}-${i}`} className="marquee-item">
-            <Icon name={item.icon} className="marquee-icon" />
-            <span className="marquee-label">{item.name}</span>
-            <span className="marquee-dot" aria-hidden="true">
-              ·
+      <div className="marquee-viewport">
+        <div className="marquee-track">
+          {[...items, ...items].map((item, i) => (
+            <span key={`${item.name}-${i}`} className="marquee-item">
+              <Icon name={item.icon} className="marquee-icon" />
+              <span className="marquee-label">{item.name}</span>
+              <span className="marquee-dot" aria-hidden="true">
+                ·
+              </span>
             </span>
-          </span>
-        ))}
+          ))}
+        </div>
       </div>
     </div>
   );
