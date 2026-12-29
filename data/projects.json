@@ -75,7 +75,18 @@
     "subtitle": "Event management platform built with Next.js and MongoDB",
     "description": "Developed a full-stack event management platform using Next.js for client and server-side features with MongoDB for persistent event data. The platform supports event discovery, management workflows, and streamlined event organization.",
     "image": "/project-cover.svg",
-    "tags": ["Next.js", "MongoDB", "Full Stack", "Event Management"],
+    "tags": [
+      "Next.js",
+      "React",
+      "MongoDB",
+      "Mongoose",
+      "Clerk",
+      "Stripe",
+      "UploadThing",
+      "Zod",
+      "React Hook Form",
+      "Tailwind CSS"
+    ],
     "actions": [
       {
         "label": "GitHub",
@@ -88,7 +99,15 @@
     "subtitle": "Social media and content sharing platform built with React.js and Firebase",
     "description": "Developed a social media and content sharing platform using React.js, Firebase, and related frontend tools to support a modern content-driven user experience.",
     "image": "/project-cover.svg",
-    "tags": ["React.js", "Firebase", "Social Media", "Content Sharing"],
+    "tags": [
+      "React",
+      "Vite",
+      "Firebase",
+      "Zustand",
+      "Chakra UI",
+      "Framer Motion",
+      "React Router"
+    ],
     "actions": [
       {
         "label": "GitHub",
