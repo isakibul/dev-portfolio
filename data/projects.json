@@ -72,27 +72,6 @@
     ]
   },
   {
-    "title": "Student Tracker API",
-    "subtitle": "TypeScript REST API for student attendance tracking with role-based auth, Zod validation, and Vitest tests",
-    "description": "Built a layered TypeScript backend service with Express.js and MongoDB for student attendance and user role management. Includes role-based authentication, bcrypt password hashing, Zod request validation, Helmet security headers, rate limiting, Dockerized MongoDB setup, and Vitest unit tests.",
-    "image": "/project-cover.svg",
-    "tags": [
-      "TypeScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Zod",
-      "Vitest",
-      "Docker"
-    ],
-    "actions": [
-      {
-        "label": "GitHub",
-        "href": "https://github.com/isakibul/student-tracker"
-      }
-    ]
-  },
-  {
     "title": "EventWave",
     "subtitle": "Event management platform built with Next.js and MongoDB",
     "description": "Developed a full-stack event management platform using Next.js for client and server-side features with MongoDB for persistent event data. The platform supports event discovery, management workflows, and streamlined event organization.",
@@ -134,6 +113,27 @@
       {
         "label": "GitHub",
         "href": "https://github.com/isakibul/nextverse"
+      }
+    ]
+  },
+  {
+    "title": "Student Tracker API",
+    "subtitle": "TypeScript REST API for student attendance tracking with role-based auth, Zod validation, and Vitest tests",
+    "description": "Built a layered TypeScript backend service with Express.js and MongoDB for student attendance and user role management. Includes role-based authentication, bcrypt password hashing, Zod request validation, Helmet security headers, rate limiting, Dockerized MongoDB setup, and Vitest unit tests.",
+    "image": "/project-cover.svg",
+    "tags": [
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Zod",
+      "Vitest",
+      "Docker"
+    ],
+    "actions": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/isakibul/student-tracker"
       }
     ]
   }
