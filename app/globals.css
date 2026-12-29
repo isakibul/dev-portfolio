@@ -401,40 +401,85 @@ body {
   transform: translateY(-1px);
 }
 
-/* ── Metrics Strip ── */
-.metrics-bar {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+/* ── Minimal Tech Stack Marquee ── */
+.minimal-marquee {
+  position: relative;
+  overflow: hidden;
+  contain: layout style paint;
   border-radius: 14px;
   border: 1px solid var(--border);
   background: var(--surface);
-  overflow: hidden;
-  margin-bottom: 4rem;
+  padding: 0.95rem 0;
+  margin-bottom: 3.75rem;
 }
 
-.metric-cell {
-  padding: 1.25rem 1.5rem;
+.minimal-marquee::before,
+.minimal-marquee::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 72px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.minimal-marquee::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--surface) 20%, transparent);
+}
+
+.minimal-marquee::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--surface) 20%, transparent);
+}
+
+.marquee-track {
   display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+  align-items: center;
+  gap: 1.15rem;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 34s linear infinite;
 }
 
-.metric-cell + .metric-cell {
-  border-left: 1px solid var(--border);
+.minimal-marquee:hover .marquee-track {
+  animation-play-state: paused;
 }
 
-.metric-num {
-  font-size: 1.6rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  color: #ffffff;
-  line-height: 1.15;
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
 }
 
-.metric-lbl {
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+}
+
+.marquee-icon {
+  color: var(--accent-light);
+  font-size: 0.84rem;
+  opacity: 0.9;
+}
+
+.marquee-label {
   font-family: var(--font-mono), monospace;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.marquee-dot {
+  margin-left: 0.6rem;
   color: var(--text-muted);
+  opacity: 0.55;
 }
 
 /* ── Content Sections ── */
@@ -1219,17 +1264,13 @@ body {
     width: 100%;
   }
 
-  .metrics-bar {
-    grid-template-columns: repeat(3, 1fr);
+  .minimal-marquee {
     margin-bottom: 3rem;
   }
 
-  .metric-cell {
-    padding: 1rem 0.85rem;
-  }
-
-  .metric-num {
-    font-size: 1.3rem;
+  .minimal-marquee::before,
+  .minimal-marquee::after {
+    width: 44px;
   }
 
   .about-meta-grid {

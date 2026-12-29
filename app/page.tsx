@@ -2,6 +2,7 @@ import skills from "@/data/skills.json";
 import projects from "@/data/projects.json";
 import { Navbar } from "@/app/components/Navbar";
 import { HoloIdentityCard } from "@/app/components/HoloIdentityCard";
+import { ProtocolTicker } from "@/app/components/ProtocolTicker";
 import { ProjectsExplorer } from "@/app/components/ProjectsExplorer";
 import { NodeConsole } from "@/app/components/NodeConsole";
 import { Icon } from "@/app/components/Icon";
@@ -79,21 +80,8 @@ export default function Home() {
           <HoloIdentityCard />
         </header>
 
-        {/* Metrics Strip */}
-        <div className="metrics-bar" aria-label="Portfolio highlights">
-          <div className="metric-cell">
-            <span className="metric-num">{projects.length}</span>
-            <span className="metric-lbl">featured builds</span>
-          </div>
-          <div className="metric-cell">
-            <span className="metric-num">{skills.length}+</span>
-            <span className="metric-lbl">core technologies</span>
-          </div>
-          <div className="metric-cell">
-            <span className="metric-num">2</span>
-            <span className="metric-lbl">live deployments</span>
-          </div>
-        </div>
+        {/* Minimal Tech Stack Marquee */}
+        <ProtocolTicker skills={skills} />
 
         {/* 01 ABOUT */}
         <section id="about" className="content-section">
