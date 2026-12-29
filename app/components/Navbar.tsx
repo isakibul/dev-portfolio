@@ -130,7 +130,7 @@ export function Navbar() {
           <Icon name="house" />
           <span>Home</span>
         </a>
-        {NAV_ITEMS.map((item) => (
+        {NAV_ITEMS.filter((item) => item.id !== "experience").map((item) => (
           <a
             key={item.id}
             href={`#${item.id}`}
