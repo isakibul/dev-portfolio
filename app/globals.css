@@ -428,22 +428,25 @@ body {
   width: 100%;
   padding-top: 0.95rem;
   border-top: 1px solid var(--border);
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
 }
 
 .profile-social-btn {
-  height: 36px;
-  border-radius: 9px;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
   border: 1px solid var(--border);
   background: rgba(255, 255, 255, 0.025);
   color: var(--text-secondary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.95rem;
+  font-size: 0.86rem;
   text-decoration: none;
+  flex-shrink: 0;
   transition:
     border-color 0.16s ease,
     background 0.16s ease,
@@ -1435,11 +1438,6 @@ body {
     width: 92px;
     height: 92px;
     margin-bottom: 0.75rem;
-  }
-
-  .profile-social-btn {
-    height: 40px;
-    border-radius: 11px;
   }
 
   .minimal-marquee {
