@@ -33,6 +33,36 @@ const ABOUT_GRID = [
   { label: "FOCUS", value: "Microservices, APIs & Applied AI" },
 ];
 
+const EXPERIENCE = [
+  {
+    org: "BeeByte Technologies",
+    role: "Full Stack Developer",
+    period: "Jul 2026 — Dec 2026",
+    highlight: true,
+    points: [
+      "Designed and deployed scalable full-stack services using Next.js, Node.js, and Express.js, reducing API response times by 20%.",
+      "Developed services to automate workflows, cutting manual processing time by 3 hours/week.",
+    ],
+  },
+  {
+    org: "Freelance Web Developer",
+    role: "Independent · Full-Stack",
+    period: "Aug 2024 — Oct 2025",
+    highlight: false,
+    points: [
+      "Developed and shipped custom full-stack web applications for diverse clients using React.js, Next.js, Node.js, MongoDB, and MySQL.",
+    ],
+  },
+];
+
+const EDUCATION = [
+  {
+    institution: "Pundra University of Science & Technology",
+    degree: "BSc in Computer Science & Engineering",
+    period: "Jan 2023 — Dec 2026",
+  },
+];
+
 export default function Home() {
   return (
     <div className="site-root" id="top">
@@ -156,10 +186,63 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 04 CONSOLE */}
-        <section id="console" className="content-section">
+        {/* 04 EXPERIENCE */}
+        <section id="experience" className="content-section">
           <div className="section-eyebrow-row">
             <span className="section-num">04</span>
+            <span className="section-name">EXPERIENCE</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <div className="exp-timeline">
+            {EXPERIENCE.map((item) => (
+              <article key={item.org} className="exp-item">
+                <span
+                  className={`exp-dot ${item.highlight ? "is-current" : ""}`}
+                  aria-hidden="true"
+                />
+                <div className="exp-body">
+                  <div className="exp-head">
+                    <h3>{item.org}</h3>
+                    <span className="exp-period">{item.period}</span>
+                  </div>
+                  <div className="exp-role">{item.role}</div>
+                  <div className="exp-desc">
+                    {item.points.map((pt) => (
+                      <p key={pt}>{pt}</p>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* 05 EDUCATION */}
+        <section id="education" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">05</span>
+            <span className="section-name">EDUCATION</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <div className="edu-list">
+            {EDUCATION.map((item) => (
+              <article key={item.institution} className="edu-row">
+                <div className="edu-main">
+                  <h3>{item.institution}</h3>
+                  <p>{item.degree}</p>
+                </div>
+                <span className="edu-period">{item.period}</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* 06 CONSOLE */}
+        <section id="console" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">06</span>
             <span className="section-name">INTERACTIVE CONSOLE</span>
             <span className="section-rule" aria-hidden="true" />
           </div>

@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { id: "about", label: "About", shortLabel: "About", icon: "layer-group" },
   { id: "projects", label: "Projects", shortLabel: "Projects", icon: "rocket" },
   { id: "stack", label: "Stack", shortLabel: "Stack", icon: "microchip" },
+  { id: "experience", label: "Experience", shortLabel: "Exp", icon: "code" },
   { id: "console", label: "Console", shortLabel: "CLI", icon: "terminal" },
 ];
 
