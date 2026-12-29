@@ -734,15 +734,17 @@ body {
   color: var(--heading);
 }
 
-.project-live-pill {
+.project-live-pill,
+.project-badge-pill {
   font-family: var(--font-mono), monospace;
-  font-size: 0.64rem;
+  font-size: 0.66rem;
   font-weight: 600;
-  padding: 0.14rem 0.48rem;
+  padding: 0.16rem 0.52rem;
   border-radius: 6px;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
   color: var(--accent-light);
+  white-space: nowrap;
 }
 
 .project-row-sub {

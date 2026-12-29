@@ -56,8 +56,9 @@
   },
   {
     "title": "PUB Connector",
-    "subtitle": "University mentorship and alumni networking platform connecting Pundra University juniors with experienced seniors and alumni",
-    "description": "Built a full-stack university community and mentorship platform bridging Pundra University juniors with seniors and alumni across software, design, data, and leadership. Powered by a Next.js App Router and TypeScript frontend with an Express.js, MySQL, and Dockerized backend.",
+    "badge": "Hackathon Winner",
+    "subtitle": "University mentorship and alumni networking platform connecting juniors with experienced seniors and alumni",
+    "description": "Hackathon-winning full-stack university community and mentorship platform bridging juniors with seniors and alumni across software, design, data, and leadership. Powered by a Next.js App Router and TypeScript frontend with an Express.js, MySQL, and Dockerized backend.",
     "image": "/project-cover.svg",
     "tags": [
       "Next.js",
