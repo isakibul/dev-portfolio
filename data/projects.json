@@ -62,11 +62,11 @@
     "tags": ["Next.js", "Redux", "Node.js", "MongoDB"],
     "actions": [
       {
-        "label": "GitHub (Client)",
+        "label": "GitHub [Client]",
         "href": "https://github.com/isakibul/hungryhulk"
       },
       {
-        "label": "GitHub (Server)",
+        "label": "GitHub [Server]",
         "href": "https://github.com/isakibul/hungryhulk-server"
       }
     ]
