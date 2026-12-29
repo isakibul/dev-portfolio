@@ -38,66 +38,60 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
   return (
     <>
       <div className="project-list" id="projectsContainer">
-        {projects.map((project) => {
-          const hasLive = project.actions.some(
-            (a) => a.label === "Live Demo" && a.href,
-          );
-          return (
-            <article key={project.title} className="project-row-card">
-              <div className="project-row-main">
-                <div className="project-row-head">
-                  <h3>{project.title}</h3>
-                  {hasLive && <span className="project-live-pill">Live</span>}
-                </div>
-
-                <p className="project-row-sub">{project.subtitle}</p>
-
-                <div className="project-row-tags">
-                  {project.tags.map((tag, idx) => (
-                    <span key={tag} className="project-row-tag-item">
-                      {idx > 0 && (
-                        <span className="project-tag-dot" aria-hidden="true">
-                          ·
-                        </span>
-                      )}
-                      {tag.toLowerCase()}
-                    </span>
-                  ))}
-                </div>
-
-                <div
-                  className="project-row-actions"
-                  aria-label={`${project.title} links`}
-                >
-                  {project.actions.map((action) =>
-                    action.href ? (
-                      <a
-                        key={action.label}
-                        className={`project-action-pill ${action.label === "Live Demo" ? "is-primary" : ""}`}
-                        href={action.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        <span>{action.label}</span>
-                        <Icon name="arrow-up-right-from-square" />
-                      </a>
-                    ) : null,
-                  )}
-                </div>
+        {projects.map((project) => (
+          <article key={project.title} className="project-row-card">
+            <div className="project-row-main">
+              <div className="project-row-head">
+                <h3>{project.title}</h3>
               </div>
 
-              <button
-                type="button"
-                className="project-row-inspect"
-                onClick={() => setInspected(project)}
-                aria-label={`Inspect ${project.title}`}
-                title="View details"
+              <p className="project-row-sub">{project.subtitle}</p>
+
+              <div className="project-row-tags">
+                {project.tags.map((tag, idx) => (
+                  <span key={tag} className="project-row-tag-item">
+                    {idx > 0 && (
+                      <span className="project-tag-dot" aria-hidden="true">
+                        ·
+                      </span>
+                    )}
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <div
+                className="project-row-actions"
+                aria-label={`${project.title} links`}
               >
-                <Icon name="chevron-right" />
-              </button>
-            </article>
-          );
-        })}
+                {project.actions.map((action) =>
+                  action.href ? (
+                    <a
+                      key={action.label}
+                      className={`project-action-pill ${action.label === "Live Demo" ? "is-primary" : ""}`}
+                      href={action.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>{action.label}</span>
+                      <Icon name="arrow-up-right-from-square" />
+                    </a>
+                  ) : null,
+                )}
+              </div>
+            </div>
+
+            <button
+              type="button"
+              className="project-row-inspect"
+              onClick={() => setInspected(project)}
+              aria-label={`Inspect ${project.title}`}
+              title="View details"
+            >
+              <Icon name="chevron-right" />
+            </button>
+          </article>
+        ))}
       </div>
 
       {inspected && (
