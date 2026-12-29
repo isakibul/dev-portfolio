@@ -62,7 +62,7 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="btn-accent"
               >
-                <span>Message me</span>
+                <span>Message Me</span>
                 <Icon name="arrow-right" />
               </a>
 
