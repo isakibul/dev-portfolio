@@ -29,7 +29,7 @@ const FOCUS_PILLARS = [
 const ABOUT_GRID = [
   { label: "ROLE", value: "Full-Stack Developer · Backend & AI" },
   { label: "BASED IN", value: "Bogura, BD · BST (UTC+6)" },
-  { label: "OPEN TO", value: "Full-time roles & freelance · Remote" },
+  { label: "OPEN TO", value: "Full-time Roles & Freelance · Remote" },
   { label: "FOCUS", value: "Microservices, APIs & Applied AI" },
 ];
 
