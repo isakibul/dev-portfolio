@@ -184,27 +184,11 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="btn-accent"
               >
-                <span>WhatsApp me</span>
+                <span>WhatsApp Me</span>
                 <Icon name="arrow-right" />
               </a>
               <a href="mailto:isakibul108@gmail.com" className="btn-ghost">
                 Email
-              </a>
-              <a
-                href="https://www.linkedin.com/in/isakibul/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-ghost"
-              >
-                LinkedIn
-              </a>
-              <a
-                href="https://github.com/isakibul"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-ghost"
-              >
-                GitHub
               </a>
               <a
                 href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"

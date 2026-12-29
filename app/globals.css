@@ -1482,7 +1482,7 @@ body {
   }
 
   .cta-section {
-    padding-bottom: 2.25rem;
+    padding-bottom: 5.5rem;
   }
 
   .cta-card {
@@ -1515,11 +1515,7 @@ body {
   }
 
   .site-footer {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 0.68rem;
-    padding: 1.25rem 0 6.25rem;
+    display: none;
   }
 
   .modal-backdrop {
@@ -1535,18 +1531,15 @@ body {
 
   .mobile-bottom-tabs {
     position: fixed;
-    bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px));
-    left: 0.85rem;
-    right: 0.85rem;
+    bottom: 0;
+    left: 0;
+    right: 0;
     z-index: 45;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 0.2rem;
-    padding: 0.38rem;
-    border-radius: 20px;
+    padding: 0.45rem 0.35rem calc(0.5rem + env(safe-area-inset-bottom, 0px));
     background: var(--nav-bg);
-    border: 1px solid var(--border-hover);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+    border-top: 1px solid var(--border);
   }
 
   .mobile-tab-item {
@@ -1554,19 +1547,11 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.2rem;
-    padding: 0.42rem 0.2rem;
-    border-radius: 14px;
+    gap: 0.25rem;
+    padding: 0.35rem 0.2rem;
     color: var(--text-muted);
     text-decoration: none;
-    transition:
-      color 0.16s ease,
-      background 0.16s ease,
-      transform 0.14s ease;
-  }
-
-  .mobile-tab-item:active {
-    transform: scale(0.92);
+    transition: color 0.15s ease;
   }
 
   .mobile-tab-item i {
@@ -1576,12 +1561,10 @@ body {
   .mobile-tab-item span {
     font-family: var(--font-mono), monospace;
     font-size: 0.58rem;
-    font-weight: 600;
   }
 
   .mobile-tab-item.is-active {
     color: var(--accent-light);
-    background: var(--accent-soft);
   }
 }
 
