@@ -55,6 +55,23 @@
     ]
   },
   {
+    "title": "HungryHulk",
+    "subtitle": "Modern full-stack restaurant application with food ordering system",
+    "description": "Developed a modern full-stack restaurant web application with an end-to-end food ordering system using Next.js and Redux on the frontend with a Node.js and MongoDB backend for menu browsing, cart management, and order workflows.",
+    "image": "/project-cover.svg",
+    "tags": ["Next.js", "Redux", "Node.js", "MongoDB"],
+    "actions": [
+      {
+        "label": "GitHub (Client)",
+        "href": "https://github.com/isakibul/hungryhulk"
+      },
+      {
+        "label": "GitHub (Server)",
+        "href": "https://github.com/isakibul/hungryhulk-server"
+      }
+    ]
+  },
+  {
     "title": "EventWave",
     "subtitle": "Event management platform built with Next.js and MongoDB",
     "description": "Developed a full-stack event management platform using Next.js for client and server-side features with MongoDB for persistent event data. The platform supports event discovery, management workflows, and streamlined event organization.",
