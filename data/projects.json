@@ -56,8 +56,8 @@
   },
   {
     "title": "HungryHulk",
-    "subtitle": "Modern full-stack restaurant application with food ordering system",
-    "description": "Developed a modern full-stack restaurant web application with an end-to-end food ordering system using Next.js and Redux on the frontend with a Node.js and MongoDB backend for menu browsing, cart management, and order workflows.",
+    "subtitle": "Complete restaurant management and online food ordering platform with admin controls",
+    "description": "Developed a complete full-stack restaurant management platform with customer food ordering, interactive menu browsing, Redux cart state, order tracking, and an admin dashboard for managing menus, orders, and restaurant operations.",
     "image": "/project-cover.svg",
     "tags": ["Next.js", "Redux", "Node.js", "MongoDB"],
     "actions": [
