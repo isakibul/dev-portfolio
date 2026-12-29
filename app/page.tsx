@@ -40,8 +40,7 @@ const EXPERIENCE = [
     period: "Jul 2026 — Dec 2026",
     highlight: true,
     points: [
-      "Designed and deployed scalable full-stack services using Next.js, Node.js, and Express.js, reducing API response times by 20%.",
-      "Developed services to automate workflows, cutting manual processing time by 3 hours/week.",
+      "Designed and deployed scalable full-stack services with Next.js, Node.js, and Express.js, and built backend automation to streamline internal workflows.",
     ],
   },
   {
