@@ -1,271 +1,285 @@
 import skills from "@/data/skills.json";
 import projects from "@/data/projects.json";
 import { Navbar } from "@/app/components/Navbar";
-import { CopyEmailButton } from "@/app/components/CopyEmailButton";
 import { HoloIdentityCard } from "@/app/components/HoloIdentityCard";
-import { ProtocolTicker } from "@/app/components/ProtocolTicker";
 import { ProjectsExplorer } from "@/app/components/ProjectsExplorer";
 import { NodeConsole } from "@/app/components/NodeConsole";
 import { Icon } from "@/app/components/Icon";
+import { LocalTime } from "@/app/components/LocalTime";
 
-const PROTOCOL_PILLARS = [
+const FOCUS_PILLARS = [
   {
-    title: "Backend & Microservices",
-    icon: "fa-solid fa-network-wired",
-    accent: "cyan",
-    desc: "Designing resilient Node.js and Express services, Kong API gateways, RabbitMQ event pipelines, and Dockerized production deployments.",
-    tags: ["Node.js", "Microservices", "Docker", "RabbitMQ"],
+    num: "01",
+    title: "Backend & microservices",
+    desc: "Node.js and Express services, PostgreSQL, Redis caching, RabbitMQ event pipelines, and Dockerized production deployments.",
   },
   {
-    title: "Data, Auth & Caching",
-    icon: "fa-solid fa-database",
-    accent: "violet",
-    desc: "Architecting high-throughput persistence with PostgreSQL and MongoDB, low-latency Redis caching, and secure JWT/OIDC flows with Keycloak.",
-    tags: ["PostgreSQL", "MongoDB", "Redis", "Keycloak"],
+    num: "02",
+    title: "Applied AI products",
+    desc: "Intelligent job matching, resume analysis, candidate discovery, and role-based AI workflows built to ship cleanly.",
   },
   {
-    title: "Full-Stack & Applied AI",
-    icon: "fa-solid fa-wand-magic-sparkles",
-    accent: "emerald",
-    desc: "Shipping type-safe Next.js and React interfaces powered by intelligent matching, resume analysis, and applied AI workflows.",
-    tags: ["Next.js", "TypeScript", "React", "Applied AI"],
+    num: "03",
+    title: "Full-stack web apps",
+    desc: "Type-safe Next.js and React interfaces paired with scalable APIs, clean data models, and responsive performance.",
   },
+];
+
+const ABOUT_GRID = [
+  { label: "ROLE", value: "Full-Stack Developer · Backend & AI" },
+  { label: "BASED IN", value: "Bogura, BD · BST (UTC+6)" },
+  { label: "OPEN TO", value: "Full-time roles & freelance · Remote" },
+  { label: "FOCUS", value: "Microservices, APIs & Applied AI" },
 ];
 
 export default function Home() {
   return (
     <div className="site-root" id="top">
-      {/* Ambient Background Layers */}
-      <div className="bg-grid" aria-hidden="true" />
-      <div className="bg-orb bg-orb-cyan" aria-hidden="true" />
-      <div className="bg-orb bg-orb-violet" aria-hidden="true" />
+      <Navbar projects={projects} />
 
-      <Navbar />
+      <main className="page-container">
+        {/* Hero */}
+        <header className="hero-section">
+          <div className="hero-left">
+            <h1 className="hero-heading">
+              Hey, I&apos;m <em className="serif-accent">Sakibul.</em>
+              <br />
+              I build scalable
+              <br />
+              web &amp; AI products.
+            </h1>
 
-      <div className="above-fold">
-        <div className="site-wrapper">
-          {/* Hero */}
-          <header className="hero">
-            <div className="hero-content">
-              <p className="hero-title-prefix">
-                Hi, I&apos;m{" "}
-                <span className="hero-name-highlight">Sakibul Islam</span>
-              </p>
-              <h1>
-                <em className="hero-gradient-text">Full-Stack</em>
-                <br />
-                Developer
-              </h1>
+            <p className="hero-sub">
+              Full-Stack Developer based in Bogura, BD — focused on{" "}
+              <strong>backend architecture, APIs &amp; applied AI</strong>.
+            </p>
 
-              <p className="hero-desc">
-                I design and develop scalable, maintainable web applications with
-                a focus on backend architecture, API design, and applied{" "}
-                <strong>AI integration</strong>.
-              </p>
-
-              <div className="hero-actions">
-                <a
-                  href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary btn-resume"
-                >
-                  <span className="btn-resume-icon" aria-hidden="true">
-                    <Icon name="file-arrow-down" />
-                  </span>
-                  <span className="btn-resume-label">View Resume</span>
-                  <span className="btn-resume-meta" aria-hidden="true">
-                    PDF
-                    <Icon name="arrow-up-right-from-square" />
-                  </span>
-                </a>
-                <a
-                  href="https://wa.me/8801780775100"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-whatsapp"
-                >
-                  <span className="btn-whatsapp-icon" aria-hidden="true">
-                    <Icon name="whatsapp" />
-                  </span>
-                  <span className="btn-whatsapp-label">Contact via WhatsApp</span>
-                  <span className="btn-whatsapp-meta" aria-hidden="true">
-                    LIVE
-                    <Icon name="arrow-up-right-from-square" />
-                  </span>
-                </a>
-              </div>
-            </div>
-
-            <div className="hero-photo">
-              <HoloIdentityCard />
-            </div>
-          </header>
-        </div>
-
-        {/* Infinite Protocol Ticker */}
-        <ProtocolTicker skills={skills} />
-      </div>
-
-      <div className="site-wrapper">
-        {/* Core Protocol Architecture Pillars */}
-        <section id="architecture">
-          <div className="section-header">
-            <span className="section-index">01 CORE PROTOCOL LAYERS</span>
-            <h2 className="section-title">Engineering Focus</h2>
-          </div>
-
-          <div className="pillars-grid">
-            {PROTOCOL_PILLARS.map((pillar) => (
-              <div
-                key={pillar.title}
-                className={`pillar-card accent-${pillar.accent}`}
+            <div className="hero-cta-row">
+              <a
+                href="https://wa.me/8801780775100"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-accent"
               >
-                <div className="pillar-top">
-                  <span className="pillar-icon">
-                    <Icon name={pillar.icon} />
-                  </span>
-                </div>
-                <h3>{pillar.title}</h3>
-                <p>{pillar.desc}</p>
-                <div className="pillar-tags">
-                  {pillar.tags.map((t) => (
-                    <span key={t} className="pillar-tag">
-                      {t}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+                <span>Message me</span>
+                <Icon name="arrow-right" />
+              </a>
 
-        {/* About: Stack & Contact */}
-        <section id="about">
-          <div className="section-header">
-            <span className="section-index">02 PROTOCOL STACK &amp; COMMS</span>
-            <h2 className="section-title">Capabilities &amp; Identity</h2>
-          </div>
+              <a
+                href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost"
+              >
+                Resume
+              </a>
 
-          <div className="about-grid">
-            <div className="info-card">
-              <div className="info-card-header">
-                <h3>
-                  <Icon name="microchip" />
-                  Technical Capabilities
-                </h3>
-                <span className="card-badge">{skills.length} MODULES</span>
-              </div>
-              <div className="skills-grid" id="skillsContainer">
-                {skills.map((skill) => (
-                  <span key={skill.name} className="skill-tag">
-                    <Icon name={skill.icon} />
-                    <span>{skill.name}</span>
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div className="info-card" id="contact">
-              <div className="info-card-header">
-                <h3>
-                  <Icon name="satellite-dish" />
-                  Professional Contact
-                </h3>
-                <span className="card-badge is-live">ONLINE</span>
-              </div>
-
-              <div className="socials">
+              <div className="hero-social-icons" aria-label="Social links">
                 <a
                   href="https://github.com/isakibul"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="social-link"
                   aria-label="GitHub"
+                  title="GitHub"
                 >
                   <Icon name="github" />
-                  <span>GitHub</span>
                 </a>
                 <a
                   href="https://www.linkedin.com/in/isakibul/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="social-link"
                   aria-label="LinkedIn"
+                  title="LinkedIn"
                 >
                   <Icon name="linkedin-in" />
-                  <span>LinkedIn</span>
                 </a>
                 <a
                   href="https://www.instagram.com/_itsakib_/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="social-link"
                   aria-label="Instagram"
+                  title="Instagram"
                 >
                   <Icon name="instagram" />
-                  <span>Instagram</span>
                 </a>
-              </div>
-
-              <div className="contact-rows">
-                <div className="contact-row">
-                  <div className="contact-row-left">
-                    <Icon name="envelope" />
-                    <a href="mailto:isakibul108@gmail.com">
-                      isakibul108@gmail.com
-                    </a>
-                  </div>
-                  <CopyEmailButton email="isakibul108@gmail.com" />
-                </div>
-                <div className="contact-row">
-                  <div className="contact-row-left">
-                    <Icon name="location-dot" />
-                    <span>Bogura, Bangladesh</span>
-                  </div>
-                  <span className="coord-tag">UTC+6</span>
-                </div>
+                <a
+                  href="mailto:isakibul108@gmail.com"
+                  aria-label="Email"
+                  title="isakibul108@gmail.com"
+                >
+                  <Icon name="envelope" />
+                </a>
               </div>
             </div>
           </div>
+
+          <HoloIdentityCard />
+        </header>
+
+        {/* Metrics Strip */}
+        <div className="metrics-bar" aria-label="Portfolio highlights">
+          <div className="metric-cell">
+            <span className="metric-num">{projects.length}</span>
+            <span className="metric-lbl">featured builds</span>
+          </div>
+          <div className="metric-cell">
+            <span className="metric-num">{skills.length}+</span>
+            <span className="metric-lbl">core technologies</span>
+          </div>
+          <div className="metric-cell">
+            <span className="metric-num">2</span>
+            <span className="metric-lbl">live deployments</span>
+          </div>
+        </div>
+
+        {/* 01 ABOUT */}
+        <section id="about" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">01</span>
+            <span className="section-name">ABOUT</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <p className="about-lead">
+            I&apos;m a full-stack developer who designs and builds scalable,
+            maintainable web applications — from Dockerized Node.js
+            microservices and clean API architectures to applied AI platforms.
+          </p>
+
+          <div className="about-meta-grid">
+            {ABOUT_GRID.map((item) => (
+              <div key={item.label} className="about-meta-cell">
+                <span className="about-meta-label">{item.label}</span>
+                <span className="about-meta-value">{item.value}</span>
+              </div>
+            ))}
+          </div>
+
+          <div className="pillars-row">
+            {FOCUS_PILLARS.map((pillar) => (
+              <div key={pillar.num} className="pillar-box">
+                <span className="pillar-num">{pillar.num}</span>
+                <h3>{pillar.title}</h3>
+                <p>{pillar.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <a href="#contact" className="inline-accent-link">
+            <span>Let&apos;s work together</span>
+            <Icon name="arrow-right" />
+          </a>
         </section>
 
-        {/* Projects */}
-        <section id="projects">
-          <div className="section-header">
-            <span className="section-index">03 ON-CHAIN &amp; CLOUD BUILDS</span>
-            <h2 className="section-title">Selected Projects</h2>
+        {/* 02 SELECTED PROJECTS */}
+        <section id="projects" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">02</span>
+            <span className="section-name">SELECTED PROJECTS</span>
+            <span className="section-rule" aria-hidden="true" />
           </div>
 
           <ProjectsExplorer projects={projects} />
+
+          <a
+            href="https://github.com/isakibul"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-subtle-link"
+          >
+            <span>All repositories on GitHub</span>
+            <Icon name="arrow-right" />
+          </a>
         </section>
 
-        {/* Interactive Node Console */}
-        <section id="console">
-          <div className="section-header">
-            <span className="section-index">04 INTERACTIVE TERMINAL</span>
-            <h2 className="section-title">Query Node Console</h2>
+        {/* 03 STACK */}
+        <section id="stack" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">03</span>
+            <span className="section-name">STACK</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <div className="stack-chips" id="skillsContainer">
+            {skills.map((skill) => (
+              <span key={skill.name} className="stack-chip">
+                {skill.name}
+              </span>
+            ))}
+          </div>
+        </section>
+
+        {/* 04 CONSOLE */}
+        <section id="console" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">04</span>
+            <span className="section-name">INTERACTIVE CONSOLE</span>
+            <span className="section-rule" aria-hidden="true" />
           </div>
 
           <NodeConsole skills={skills} projects={projects} />
         </section>
-      </div>
 
-      {/* Footer */}
-      <footer className="site-footer">
-        <div className="site-footer-inner">
-          <div className="footer-left">
-            <span className="status-dot" />
-            <span className="footer-name">SAKIBUL ISLAM</span>
-            <span className="footer-year">· © 2027</span>
+        {/* GET IN TOUCH CTA */}
+        <section id="contact" className="cta-section">
+          <div className="cta-card">
+            <span className="cta-eyebrow">GET IN TOUCH</span>
+            <h2 className="cta-heading">
+              Have an idea? <em className="serif-accent">Let&apos;s build it.</em>
+            </h2>
+            <p className="cta-desc">
+              Open to full-time roles and freelance work — reach out any way
+              that&apos;s easiest.
+            </p>
+            <div className="cta-actions">
+              <a
+                href="https://wa.me/8801780775100"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-accent"
+              >
+                <span>WhatsApp me</span>
+                <Icon name="arrow-right" />
+              </a>
+              <a href="mailto:isakibul108@gmail.com" className="btn-ghost">
+                Email
+              </a>
+              <a
+                href="https://www.linkedin.com/in/isakibul/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/isakibul"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost"
+              >
+                GitHub
+              </a>
+              <a
+                href="https://drive.google.com/drive/folders/1gCXCl1-Htps8BKLS_biQW45tDT1CYQzI?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost"
+              >
+                Resume
+              </a>
+            </div>
           </div>
+        </section>
 
-          <a href="#top" className="footer-top-link">
-            <span>BACK TO TOP</span>
-            <Icon name="arrow-up" />
-          </a>
-        </div>
-      </footer>
+        {/* Footer */}
+        <footer className="site-footer">
+          <span>© 2027 Sakibul Islam</span>
+          <span className="footer-right-meta">
+            Bogura · <LocalTime /> · press <kbd>/</kbd> to search
+          </span>
+        </footer>
+      </main>
     </div>
   );
 }

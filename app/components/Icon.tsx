@@ -198,6 +198,14 @@ const ICONS: Record<string, ReactNode> = {
       <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)" />
     </>
   ),
+  search: (
+    <>
+      <circle cx="11" cy="11" r="7" />
+      <path d="m21 21-4.35-4.35" />
+    </>
+  ),
+  "arrow-right": <path d="M5 12h14m-6-6 6 6-6 6" />,
+  "chevron-right": <path d="m9 18 6-6-6-6" />,
 };
 
 export function Icon({ name, className }: IconProps) {
