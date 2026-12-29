@@ -17,6 +17,8 @@
   --accent-soft: rgba(34, 197, 94, 0.12);
   --accent-border: rgba(34, 197, 94, 0.28);
   --accent-glow: 0 8px 28px rgba(34, 197, 94, 0.28);
+  --font-serif: var(--font-sans);
+  --font-mono: var(--font-sans);
 }
 
 *,
@@ -199,11 +201,11 @@ body {
 }
 
 .serif-accent {
-  font-family: var(--font-serif), Georgia, serif;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
   font-style: italic;
-  font-weight: 400;
+  font-weight: 700;
   color: var(--accent-light);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 .hero-sub {
