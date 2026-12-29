@@ -25,11 +25,6 @@ export function HoloIdentityCard() {
         </p>
       </div>
 
-      <div className="profile-availability">
-        <span className="status-dot" aria-hidden="true" />
-        <span>Available for new projects</span>
-      </div>
-
       <div className="profile-socials" aria-label="Social links">
         <a
           href="https://github.com/isakibul"

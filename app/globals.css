@@ -351,7 +351,7 @@ body {
 }
 
 .profile-card-identity {
-  margin-bottom: 0.95rem;
+  margin-bottom: 1.1rem;
 }
 
 .profile-card-name {
@@ -365,56 +365,6 @@ body {
   font-family: var(--font-mono), monospace;
   font-size: 0.7rem;
   color: var(--text-muted);
-}
-
-.profile-availability {
-  width: 100%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
-  padding: 0.52rem 0.85rem;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.025);
-  font-size: 0.74rem;
-  color: var(--text-secondary);
-  margin-bottom: 1.1rem;
-}
-
-.status-dot {
-  position: relative;
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent-light);
-  flex-shrink: 0;
-}
-
-.status-dot::after {
-  content: "";
-  position: absolute;
-  inset: -3px;
-  border-radius: 50%;
-  border: 1.5px solid var(--accent-light);
-  animation: pulse-dot 2.2s ease-out infinite;
-  pointer-events: none;
-}
-
-@keyframes pulse-dot {
-  0% {
-    transform: scale(0.75);
-    opacity: 0.85;
-  }
-  70% {
-    transform: scale(2);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(2);
-    opacity: 0;
-  }
 }
 
 .profile-socials {
