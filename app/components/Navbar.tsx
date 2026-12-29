@@ -81,8 +81,8 @@ export function Navbar() {
               <Image
                 src="/logo.png"
                 alt=""
-                width={24}
-                height={24}
+                width={30}
+                height={30}
                 className="nav-brand-logo"
                 priority
                 unoptimized
