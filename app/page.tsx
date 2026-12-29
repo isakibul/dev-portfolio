@@ -12,17 +12,17 @@ const FOCUS_PILLARS = [
   {
     num: "01",
     title: "Full-Stack Web Apps",
-    desc: "Type-safe Next.js and React interfaces paired with scalable APIs, clean data models, and responsive performance.",
+    desc: "End-to-end web applications built with Next.js, React, and TypeScript — designed for speed, clean UX, and effortless scaling from MVP to production.",
   },
   {
     num: "02",
     title: "Backend & Microservices",
-    desc: "Node.js and Express services, PostgreSQL, Redis caching, RabbitMQ event pipelines, and Dockerized production deployments.",
+    desc: "Resilient APIs, distributed Node.js services, caching, message queues, and Dockerized deployments engineered for reliability and maintainability.",
   },
   {
     num: "03",
     title: "Applied AI Products",
-    desc: "Intelligent job matching, resume analysis, candidate discovery, and role-based AI workflows built to ship cleanly.",
+    desc: "Custom LLM integrations, smart document parsing, AI assistants, and automated workflows tailored to solve real business problems.",
   },
 ];
 
