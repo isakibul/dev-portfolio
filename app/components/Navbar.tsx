@@ -3,8 +3,6 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { Icon } from "@/app/components/Icon";
-import { CommandPalette } from "@/app/components/CommandPalette";
-import type { ProjectItem } from "@/app/components/ProjectsExplorer";
 
 const NAV_ITEMS = [
   { id: "about", label: "About", shortLabel: "About", icon: "layer-group" },
@@ -13,36 +11,32 @@ const NAV_ITEMS = [
   { id: "console", label: "Console", shortLabel: "CLI", icon: "terminal" },
 ];
 
-export function Navbar({ projects }: { projects: ProjectItem[] }) {
-  const [cmdOpen, setCmdOpen] = useState(false);
+export function Navbar() {
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
   const [activeId, setActiveId] = useState("top");
 
   useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        setCmdOpen((prev) => !prev);
-        return;
-      }
-      if (
-        e.key === "/" &&
-        !(e.target instanceof HTMLInputElement) &&
-        !(e.target instanceof HTMLTextAreaElement)
-      ) {
-        e.preventDefault();
-        setCmdOpen(true);
-      }
-    };
-
-    const onCustomOpen = () => setCmdOpen(true);
-
-    window.addEventListener("keydown", onKeyDown);
-    window.addEventListener("open-command-palette", onCustomOpen);
-    return () => {
-      window.removeEventListener("keydown", onKeyDown);
-      window.removeEventListener("open-command-palette", onCustomOpen);
-    };
+    const current =
+      document.documentElement.getAttribute("data-theme") === "light"
+        ? "light"
+        : "dark";
+    setTheme(current);
   }, []);
+
+  const toggleTheme = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    if (next === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      // Ignore storage errors
+    }
+  };
 
   useEffect(() => {
     const sectionIds = NAV_ITEMS.map((item) => item.id);
@@ -114,12 +108,12 @@ export function Navbar({ projects }: { projects: ProjectItem[] }) {
 
             <button
               type="button"
-              className="nav-search-btn"
-              onClick={() => setCmdOpen(true)}
-              aria-label="Open quick search"
+              className="nav-theme-btn"
+              onClick={toggleTheme}
+              aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+              title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
             >
-              <Icon name="search" />
-              <kbd>⌘K</kbd>
+              <Icon name={theme === "dark" ? "sun" : "moon"} />
             </button>
           </div>
         </div>
@@ -148,12 +142,6 @@ export function Navbar({ projects }: { projects: ProjectItem[] }) {
           </a>
         ))}
       </nav>
-
-      <CommandPalette
-        open={cmdOpen}
-        onClose={() => setCmdOpen(false)}
-        projects={projects}
-      />
     </>
   );
 }

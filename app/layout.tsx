@@ -15,9 +15,27 @@ export const metadata: Metadata = {
     "Full-Stack Developer based in Bogura, BD — building scalable web applications, backend systems, and applied AI products.",
 };
 
+const themeInitScript = `
+  (function () {
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved === "light") {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    } catch (e) {}
+  })();
+`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`dark ${spaceGrotesk.variable}`}>
+    <html
+      lang="en"
+      className={spaceGrotesk.variable}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );

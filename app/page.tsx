@@ -36,7 +36,7 @@ const ABOUT_GRID = [
 export default function Home() {
   return (
     <div className="site-root" id="top">
-      <Navbar projects={projects} />
+      <Navbar />
 
       <main className="page-container">
         {/* Hero */}
