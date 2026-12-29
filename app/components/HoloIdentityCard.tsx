@@ -30,23 +30,46 @@ export function HoloIdentityCard() {
         <span>Available for new projects</span>
       </div>
 
-      <a
-        href="https://hirenova.isakibul.online/"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="profile-shipping"
-      >
-        <span className="profile-shipping-icon" aria-hidden="true">
-          <Icon name="rocket" />
-        </span>
-        <span className="profile-shipping-body">
-          <span className="profile-shipping-eyebrow">NOW SHIPPING</span>
-          <span className="profile-shipping-title">
-            HirenNova <span className="profile-shipping-ver">live</span>
-          </span>
-        </span>
-        <Icon name="arrow-right" className="profile-shipping-arrow" />
-      </a>
+      <div className="profile-socials" aria-label="Social links">
+        <a
+          href="https://github.com/isakibul"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="profile-social-btn"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <Icon name="github" />
+        </a>
+        <a
+          href="https://www.linkedin.com/in/isakibul/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="profile-social-btn"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <Icon name="linkedin-in" />
+        </a>
+        <a
+          href="https://www.instagram.com/_itsakib_/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="profile-social-btn"
+          aria-label="Instagram"
+          title="Instagram"
+        >
+          <Icon name="instagram" />
+        </a>
+        <a
+          href="mailto:isakibul108@gmail.com"
+          className="profile-social-btn"
+          aria-label="Email"
+          title="isakibul108@gmail.com"
+        >
+          <Icon name="envelope" />
+        </a>
+      </div>
     </aside>
   );
 }

@@ -73,43 +73,6 @@ export default function Home() {
               >
                 Resume
               </a>
-
-              <div className="hero-social-icons" aria-label="Social links">
-                <a
-                  href="https://github.com/isakibul"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub"
-                  title="GitHub"
-                >
-                  <Icon name="github" />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/isakibul/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                  title="LinkedIn"
-                >
-                  <Icon name="linkedin-in" />
-                </a>
-                <a
-                  href="https://www.instagram.com/_itsakib_/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Instagram"
-                  title="Instagram"
-                >
-                  <Icon name="instagram" />
-                </a>
-                <a
-                  href="mailto:isakibul108@gmail.com"
-                  aria-label="Email"
-                  title="isakibul108@gmail.com"
-                >
-                  <Icon name="envelope" />
-                </a>
-              </div>
             </div>
           </div>
 

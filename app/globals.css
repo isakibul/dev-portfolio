@@ -417,70 +417,38 @@ body {
   }
 }
 
-.profile-shipping {
+.profile-socials {
   width: 100%;
   padding-top: 0.95rem;
   border-top: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  text-decoration: none;
-  text-align: left;
-  color: var(--text);
-  transition: color 0.16s ease;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
 }
 
-.profile-shipping-icon {
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: var(--accent-soft);
-  border: 1px solid var(--accent-border);
-  color: var(--accent-light);
+.profile-social-btn {
+  height: 36px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--text-secondary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.8rem;
-  flex-shrink: 0;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition:
+    border-color 0.16s ease,
+    background 0.16s ease,
+    color 0.16s ease,
+    transform 0.16s ease;
 }
 
-.profile-shipping-body {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  min-width: 0;
-}
-
-.profile-shipping-eyebrow {
-  font-family: var(--font-mono), monospace;
-  font-size: 0.58rem;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-}
-
-.profile-shipping-title {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.profile-shipping-ver {
-  font-family: var(--font-mono), monospace;
-  font-size: 0.68rem;
-  font-weight: 500;
+.profile-social-btn:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
   color: var(--accent-light);
-  margin-left: 0.25rem;
-}
-
-.profile-shipping-arrow {
-  color: var(--text-muted);
-  font-size: 0.8rem;
-  transition: transform 0.16s ease, color 0.16s ease;
-}
-
-.profile-shipping:hover .profile-shipping-arrow {
-  color: var(--accent-light);
-  transform: translateX(3px);
+  transform: translateY(-1px);
 }
 
 /* ── Metrics Strip ── */
