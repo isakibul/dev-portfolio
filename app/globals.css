@@ -565,7 +565,6 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.9rem;
-  margin-bottom: 1.5rem;
 }
 
 .pillar-box {

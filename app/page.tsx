@@ -11,18 +11,18 @@ import { LocalTime } from "@/app/components/LocalTime";
 const FOCUS_PILLARS = [
   {
     num: "01",
-    title: "Backend & microservices",
-    desc: "Node.js and Express services, PostgreSQL, Redis caching, RabbitMQ event pipelines, and Dockerized production deployments.",
+    title: "Full-Stack Web Apps",
+    desc: "Type-safe Next.js and React interfaces paired with scalable APIs, clean data models, and responsive performance.",
   },
   {
     num: "02",
-    title: "Applied AI products",
-    desc: "Intelligent job matching, resume analysis, candidate discovery, and role-based AI workflows built to ship cleanly.",
+    title: "Backend & Microservices",
+    desc: "Node.js and Express services, PostgreSQL, Redis caching, RabbitMQ event pipelines, and Dockerized production deployments.",
   },
   {
     num: "03",
-    title: "Full-stack web apps",
-    desc: "Type-safe Next.js and React interfaces paired with scalable APIs, clean data models, and responsive performance.",
+    title: "Applied AI Products",
+    desc: "Intelligent job matching, resume analysis, candidate discovery, and role-based AI workflows built to ship cleanly.",
   },
 ];
 
@@ -115,11 +115,6 @@ export default function Home() {
               </div>
             ))}
           </div>
-
-          <a href="#contact" className="inline-accent-link">
-            <span>Let&apos;s work together</span>
-            <Icon name="arrow-right" />
-          </a>
         </section>
 
         {/* 02 SELECTED PROJECTS */}
