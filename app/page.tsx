@@ -220,9 +220,9 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="site-footer">
-          <span>© 2027 Sakibul Islam</span>
+          <span>© 2027 · Sakibul Islam</span>
           <span className="footer-right-meta">
-            Bogura · <LocalTime /> · press <kbd>/</kbd> to search
+            Bogura · <LocalTime />
           </span>
         </footer>
       </main>
