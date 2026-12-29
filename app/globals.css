@@ -378,7 +378,7 @@ body {
     var(--accent-light) 360deg
   );
   will-change: transform;
-  animation: avatar-ring-spin 4.5s linear infinite;
+  animation: avatar-ring-spin 9s linear infinite;
 }
 
 @keyframes avatar-ring-spin {
