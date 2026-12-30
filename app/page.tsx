@@ -76,7 +76,7 @@ const VOLUNTEERING = [
     period: "Oct 2024 — Nov 2025",
   },
   {
-    org: "NASA Space App Challenge",
+    org: "NASA International Space App Challenge",
     role: "Volunteer",
     period: "2024",
   },
