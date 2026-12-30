@@ -64,6 +64,24 @@ const EDUCATION = [
   },
 ];
 
+const VOLUNTEERING = [
+  {
+    org: "PUB Computer & Programming Club",
+    role: "President, Vice President & General Secretary",
+    period: "Jul 2024 — Oct 2026",
+  },
+  {
+    org: "BASIS Students' Forum PUB Chapter",
+    role: "Co-convener",
+    period: "Oct 2024 — Nov 2025",
+  },
+  {
+    org: "NASA Space App Challenge",
+    role: "Volunteer",
+    period: "2024",
+  },
+];
+
 export default function Home() {
   return (
     <div className="site-root" id="top">
@@ -254,10 +272,31 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 06 CONSOLE */}
-        <section id="console" className="content-section">
+        {/* 06 LEADERSHIP & VOLUNTEERING */}
+        <section id="volunteering" className="content-section">
           <div className="section-eyebrow-row">
             <span className="section-num">06</span>
+            <span className="section-name">LEADERSHIP &amp; VOLUNTEERING</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <div className="edu-list">
+            {VOLUNTEERING.map((item) => (
+              <article key={item.org} className="edu-row">
+                <div className="edu-main">
+                  <h3>{item.org}</h3>
+                  <p>{item.role}</p>
+                </div>
+                <span className="edu-period">{item.period}</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* 07 CONSOLE */}
+        <section id="console" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">07</span>
             <span className="section-name">INTERACTIVE CONSOLE</span>
             <span className="section-rule" aria-hidden="true" />
           </div>
