@@ -79,6 +79,7 @@
   },
   {
     "title": "HungryHulk",
+    "badge": "Freelance Work",
     "subtitle": "Complete restaurant management and online food ordering platform with admin controls",
     "description": "Developed a complete full-stack restaurant management platform with customer food ordering, interactive menu browsing, Redux cart state, order tracking, and an admin dashboard for managing menus, orders, and restaurant operations.",
     "image": "/project-cover.svg",
