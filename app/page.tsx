@@ -37,6 +37,7 @@ const EXPERIENCE = [
   {
     org: "BeeByte Technologies",
     href: "https://beebytetechnologies.com/",
+    icon: "briefcase",
     role: "Full Stack Developer",
     period: "Jul 2026 — Dec 2026",
     highlight: true,
@@ -47,6 +48,7 @@ const EXPERIENCE = [
   {
     org: "Freelance Web Developer",
     href: undefined,
+    icon: "laptop-code",
     role: "Independent · Full-Stack",
     period: "Aug 2024 — Oct 2025",
     highlight: false,
@@ -59,6 +61,7 @@ const EXPERIENCE = [
 const EDUCATION = [
   {
     institution: "Pundra University of Science & Technology",
+    icon: "graduation-cap",
     degree: "BSc in Computer Science & Engineering",
     period: "Jan 2023 — Dec 2026",
   },
@@ -68,18 +71,21 @@ const VOLUNTEERING = [
   {
     org: "PUB Computer & Programming Club",
     href: "https://www.facebook.com/PUBCPC",
+    icon: "code",
     role: "President, Vice President & General Secretary",
     period: "Jul 2024 — Oct 2026",
   },
   {
     org: "BASIS Students' Forum PUB Chapter",
     href: "https://www.facebook.com/bsfpubchapter",
+    icon: "users",
     role: "Co-convener",
     period: "Oct 2024 — Nov 2025",
   },
   {
     org: "NASA International Space App Challenge",
     href: undefined,
+    icon: "globe",
     role: "Volunteer",
     period: "2024",
   },
@@ -203,7 +209,10 @@ export default function Home() {
                     </h3>
                     <span className="exp-period">{item.period}</span>
                   </div>
-                  <div className="exp-role">{item.role}</div>
+                  <div className="exp-role">
+                    <Icon name={item.icon} className="exp-role-icon" />
+                    <span>{item.role}</span>
+                  </div>
                   <div className="exp-desc">
                     {item.points.map((pt) => (
                       <p key={pt}>{pt}</p>
@@ -226,9 +235,14 @@ export default function Home() {
           <div className="edu-list">
             {EDUCATION.map((item) => (
               <article key={item.institution} className="edu-row">
-                <div className="edu-main">
-                  <h3>{item.institution}</h3>
-                  <p>{item.degree}</p>
+                <div className="edu-left">
+                  <span className="edu-icon-box" aria-hidden="true">
+                    <Icon name={item.icon} />
+                  </span>
+                  <div className="edu-main">
+                    <h3>{item.institution}</h3>
+                    <p>{item.degree}</p>
+                  </div>
                 </div>
                 <span className="edu-period">{item.period}</span>
               </article>
@@ -286,23 +300,28 @@ export default function Home() {
           <div className="edu-list">
             {VOLUNTEERING.map((item) => (
               <article key={item.org} className="edu-row">
-                <div className="edu-main">
-                  <h3>
-                    {item.href ? (
-                      <a
-                        href={item.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="exp-org-link"
-                      >
-                        <span>{item.org}</span>
-                        <Icon name="arrow-up-right-from-square" />
-                      </a>
-                    ) : (
-                      item.org
-                    )}
-                  </h3>
-                  <p>{item.role}</p>
+                <div className="edu-left">
+                  <span className="edu-icon-box" aria-hidden="true">
+                    <Icon name={item.icon} />
+                  </span>
+                  <div className="edu-main">
+                    <h3>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="exp-org-link"
+                        >
+                          <span>{item.org}</span>
+                          <Icon name="arrow-up-right-from-square" />
+                        </a>
+                      ) : (
+                        item.org
+                      )}
+                    </h3>
+                    <p>{item.role}</p>
+                  </div>
                 </div>
                 <span className="edu-period">{item.period}</span>
               </article>
