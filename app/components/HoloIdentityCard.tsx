@@ -37,6 +37,16 @@ export function HoloIdentityCard() {
           <Icon name="github" />
         </a>
         <a
+          href="https://leetcode.com/u/isakibul/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="profile-social-btn"
+          aria-label="LeetCode"
+          title="LeetCode"
+        >
+          <Icon name="leetcode" />
+        </a>
+        <a
           href="https://www.linkedin.com/in/isakibul/"
           target="_blank"
           rel="noopener noreferrer"
