@@ -141,9 +141,11 @@ body {
 .nav-brand-logo-wrap {
   width: 30px;
   height: 30px;
+  padding: 0;
   border-radius: 8px;
   overflow: hidden;
-  border: 1px solid var(--border-hover);
+  border: 1px solid var(--border);
+  background: var(--surface);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -189,6 +191,7 @@ body {
 .nav-theme-btn {
   width: 30px;
   height: 30px;
+  padding: 0;
   border-radius: 8px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -196,7 +199,9 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.86rem;
+  font-size: 0.96rem;
+  line-height: 1;
+  flex-shrink: 0;
   cursor: pointer;
   transition:
     border-color 0.16s ease,
