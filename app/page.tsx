@@ -36,6 +36,7 @@ const ABOUT_GRID = [
 const EXPERIENCE = [
   {
     org: "BeeByte Technologies",
+    href: "https://beebytetechnologies.com/",
     role: "Full Stack Developer",
     period: "Jul 2026 — Dec 2026",
     highlight: true,
@@ -45,6 +46,7 @@ const EXPERIENCE = [
   },
   {
     org: "Freelance Web Developer",
+    href: undefined,
     role: "Independent · Full-Stack",
     period: "Aug 2024 — Oct 2025",
     highlight: false,
@@ -163,7 +165,21 @@ export default function Home() {
                 />
                 <div className="exp-body">
                   <div className="exp-head">
-                    <h3>{item.org}</h3>
+                    <h3>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="exp-org-link"
+                        >
+                          <span>{item.org}</span>
+                          <Icon name="arrow-up-right-from-square" />
+                        </a>
+                      ) : (
+                        item.org
+                      )}
+                    </h3>
                     <span className="exp-period">{item.period}</span>
                   </div>
                   <div className="exp-role">{item.role}</div>
