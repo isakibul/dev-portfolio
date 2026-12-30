@@ -67,16 +67,19 @@ const EDUCATION = [
 const VOLUNTEERING = [
   {
     org: "PUB Computer & Programming Club",
+    href: "https://www.facebook.com/PUBCPC",
     role: "President, Vice President & General Secretary",
     period: "Jul 2024 — Oct 2026",
   },
   {
     org: "BASIS Students' Forum PUB Chapter",
+    href: "https://www.facebook.com/bsfpubchapter",
     role: "Co-convener",
     period: "Oct 2024 — Nov 2025",
   },
   {
     org: "NASA International Space App Challenge",
+    href: undefined,
     role: "Volunteer",
     period: "2024",
   },
@@ -284,7 +287,21 @@ export default function Home() {
             {VOLUNTEERING.map((item) => (
               <article key={item.org} className="edu-row">
                 <div className="edu-main">
-                  <h3>{item.org}</h3>
+                  <h3>
+                    {item.href ? (
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="exp-org-link"
+                      >
+                        <span>{item.org}</span>
+                        <Icon name="arrow-up-right-from-square" />
+                      </a>
+                    ) : (
+                      item.org
+                    )}
+                  </h3>
                   <p>{item.role}</p>
                 </div>
                 <span className="edu-period">{item.period}</span>
