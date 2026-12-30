@@ -146,49 +146,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 02 SELECTED PROJECTS */}
-        <section id="projects" className="content-section">
-          <div className="section-eyebrow-row">
-            <span className="section-num">02</span>
-            <span className="section-name">SELECTED PROJECTS</span>
-            <span className="section-rule" aria-hidden="true" />
-          </div>
-
-          <ProjectsExplorer projects={projects} />
-
-          <a
-            href="https://github.com/isakibul"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-subtle-link"
-          >
-            <span>All repositories on GitHub</span>
-            <Icon name="arrow-right" />
-          </a>
-        </section>
-
-        {/* 03 STACK */}
-        <section id="stack" className="content-section">
-          <div className="section-eyebrow-row">
-            <span className="section-num">03</span>
-            <span className="section-name">STACK</span>
-            <span className="section-rule" aria-hidden="true" />
-          </div>
-
-          <div className="stack-chips" id="skillsContainer">
-            {skills.map((skill) => (
-              <span key={skill.name} className="stack-chip">
-                <Icon name={skill.icon} className="stack-chip-icon" />
-                <span>{skill.name}</span>
-              </span>
-            ))}
-          </div>
-        </section>
-
-        {/* 04 EXPERIENCE */}
+        {/* 02 EXPERIENCE */}
         <section id="experience" className="content-section">
           <div className="section-eyebrow-row">
-            <span className="section-num">04</span>
+            <span className="section-num">02</span>
             <span className="section-name">EXPERIENCE</span>
             <span className="section-rule" aria-hidden="true" />
           </div>
@@ -217,10 +178,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 05 EDUCATION */}
+        {/* 03 EDUCATION */}
         <section id="education" className="content-section">
           <div className="section-eyebrow-row">
-            <span className="section-num">05</span>
+            <span className="section-num">03</span>
             <span className="section-name">EDUCATION</span>
             <span className="section-rule" aria-hidden="true" />
           </div>
@@ -234,6 +195,45 @@ export default function Home() {
                 </div>
                 <span className="edu-period">{item.period}</span>
               </article>
+            ))}
+          </div>
+        </section>
+
+        {/* 04 SELECTED PROJECTS */}
+        <section id="projects" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">04</span>
+            <span className="section-name">SELECTED PROJECTS</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <ProjectsExplorer projects={projects} />
+
+          <a
+            href="https://github.com/isakibul"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-subtle-link"
+          >
+            <span>All repositories on GitHub</span>
+            <Icon name="arrow-right" />
+          </a>
+        </section>
+
+        {/* 05 STACK */}
+        <section id="stack" className="content-section">
+          <div className="section-eyebrow-row">
+            <span className="section-num">05</span>
+            <span className="section-name">STACK</span>
+            <span className="section-rule" aria-hidden="true" />
+          </div>
+
+          <div className="stack-chips" id="skillsContainer">
+            {skills.map((skill) => (
+              <span key={skill.name} className="stack-chip">
+                <Icon name={skill.icon} className="stack-chip-icon" />
+                <span>{skill.name}</span>
+              </span>
             ))}
           </div>
         </section>
