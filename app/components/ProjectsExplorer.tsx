@@ -10,6 +10,7 @@ export interface ProjectAction {
 
 export interface ProjectItem {
   title: string;
+  period?: string;
   badge?: string;
   subtitle: string;
   description: string;
@@ -44,6 +45,9 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
             <div className="project-row-main">
               <div className="project-row-head">
                 <h3>{project.title}</h3>
+                {project.period && (
+                  <span className="project-period">{project.period}</span>
+                )}
                 {project.badge && (
                   <span className="project-badge-pill">{project.badge}</span>
                 )}
@@ -108,7 +112,12 @@ export function ProjectsExplorer({ projects }: { projects: ProjectItem[] }) {
             <div className="detail-modal-header">
               <div>
                 <span className="detail-modal-eyebrow">
-                  {inspected.badge ? inspected.badge.toUpperCase() : "PROJECT DETAILS"}
+                  {[
+                    inspected.badge ? inspected.badge.toUpperCase() : "PROJECT DETAILS",
+                    inspected.period,
+                  ]
+                    .filter(Boolean)
+                    .join(" · ")}
                 </span>
                 <h2 id="inspect-modal-title">{inspected.title}</h2>
               </div>

@@ -1,6 +1,7 @@
 [
   {
     "title": "HireNova",
+    "period": "Mar 2025 — May 2026",
     "subtitle": "AI-powered job platform for jobseekers, recruiters, and hiring teams",
     "description": "Developed an AI-powered recruitment platform with intelligent job matching, resume analysis, candidate discovery, application tracking, collaborative hiring workflows, role-based dashboards, and AI-driven recruitment insights.",
     "image": "/project-cover.svg",
@@ -28,6 +29,7 @@
   },
   {
     "title": "E-Commerce Microservice",
+    "period": "Mar — Apr 2026",
     "subtitle": "Dockerized microservice backend system with PostgreSQL, Redis, and RabbitMQ",
     "description": "Developed a production-aware e-commerce microservice platform with seven Node.js backend services for authentication, users, products, inventory, cart, orders, and email. The system uses PostgreSQL for data, Redis for cart workflows, and RabbitMQ for asynchronous messaging.",
     "image": "/project-cover.svg",
@@ -56,6 +58,7 @@
   },
   {
     "title": "PUB Connector",
+    "period": "Nov — Dec 2024",
     "badge": "Hackathon Winner",
     "subtitle": "University mentorship and alumni networking platform connecting juniors with experienced seniors and alumni",
     "description": "Hackathon-winning full-stack university community and mentorship platform bridging juniors with seniors and alumni across software, design, data, and leadership. Powered by a Next.js App Router and TypeScript frontend with an Express.js, MySQL, and Dockerized backend.",
@@ -79,6 +82,7 @@
   },
   {
     "title": "HungryHulk",
+    "period": "May — Jun 2024",
     "badge": "Freelance Work",
     "subtitle": "Complete restaurant management and online food ordering platform with admin controls",
     "description": "Developed a complete full-stack restaurant management platform with customer food ordering, interactive menu browsing, Redux cart state, order tracking, and an admin dashboard for managing menus, orders, and restaurant operations.",
@@ -97,6 +101,7 @@
   },
   {
     "title": "EventWave",
+    "period": "Mar 2024",
     "subtitle": "Event management platform built with Next.js and MongoDB",
     "description": "Developed a full-stack event management platform using Next.js for client and server-side features with MongoDB for persistent event data. The platform supports event discovery, management workflows, and streamlined event organization.",
     "image": "/project-cover.svg",
@@ -121,6 +126,7 @@
   },
   {
     "title": "NextVerse",
+    "period": "Jan — Feb 2024",
     "subtitle": "Social media and content sharing platform built with React.js and Firebase",
     "description": "Developed a social media and content sharing platform using React.js, Firebase, and related frontend tools to support a modern content-driven user experience.",
     "image": "/project-cover.svg",
@@ -142,6 +148,7 @@
   },
   {
     "title": "Student Tracker API",
+    "period": "Nov — Dec 2023",
     "subtitle": "TypeScript REST API for student attendance tracking with role-based auth, Zod validation, and Vitest tests",
     "description": "Built a layered TypeScript backend service with Express.js and MongoDB for student attendance and user role management. Includes role-based authentication, bcrypt password hashing, Zod request validation, Helmet security headers, rate limiting, Dockerized MongoDB setup, and Vitest unit tests.",
     "image": "/project-cover.svg",

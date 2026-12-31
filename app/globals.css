@@ -728,8 +728,9 @@ body {
 
 .project-row-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.5rem 0.6rem;
   margin-bottom: 0.35rem;
 }
 
@@ -737,6 +738,18 @@ body {
   font-size: 1.02rem;
   font-weight: 700;
   color: var(--heading);
+}
+
+.project-period {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0.14rem 0.48rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-muted);
+  white-space: nowrap;
 }
 
 .project-live-pill,
