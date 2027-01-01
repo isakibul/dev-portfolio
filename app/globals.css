@@ -1704,7 +1704,7 @@ body {
     justify-content: center;
     gap: 0.25rem;
     padding: 0.35rem 0.2rem;
-    color: var(--text-muted);
+    color: var(--text-secondary);
     text-decoration: none;
     transition: color 0.15s ease;
   }
@@ -1715,8 +1715,10 @@ body {
 
   .mobile-tab-item span {
     font-family: var(--font-mono), monospace;
-    font-size: 0.58rem;
+    font-size: 0.56rem;
     font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
   }
 
   .mobile-tab-item.is-active {
