@@ -1716,6 +1716,7 @@ body {
   .mobile-tab-item span {
     font-family: var(--font-mono), monospace;
     font-size: 0.58rem;
+    font-weight: 600;
   }
 
   .mobile-tab-item.is-active {
